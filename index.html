@@ -30,7 +30,7 @@
 
 	<!-- Custom stylesheet - for your changes -->
 	
-  <link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228c" media="screen">
+  <link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228d" media="screen">
 
 	<!--Favicon-->
 	<link rel="shortcut icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
@@ -878,27 +878,13 @@
 (function () {
 	var grid = document.getElementById('latest-news-grid');
 	if (!grid) return;
-	var rssUrl = 'https://news.google.com/rss/search?q=' + encodeURIComponent('太陽能 綠能 when:30d') + '&hl=zh-TW&gl=TW&ceid=TW:zh-Hant';
-	var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(rssUrl);
-	var fallbackImgs = [
-		'https://rsil.tw/images/blog/blog-post-1.jpg',
-		'https://rsil.tw/images/blog/blog-post-2.jpg',
-		'https://rsil.tw/images/blog/blog-post-3.jpg'
-	];
-	fetch(apiUrl)
+	fetch('https://rsil.tw/data/solar-news.json?t=' + Math.floor(Date.now() / 600000))
 		.then(function (res) { return res.ok ? res.json() : null; })
 		.then(function (data) {
-			if (!data || data.status !== 'ok' || !Array.isArray(data.items) || data.items.length === 0) return;
+			if (!data || !Array.isArray(data.items) || data.items.length === 0) return;
 			var items = data.items.slice(0, 3);
 			grid.innerHTML = '';
-			items.forEach(function (item, idx) {
-				var rawTitle = item.title || '';
-				var splitIdx = rawTitle.lastIndexOf(' - ');
-				var titleText = splitIdx > 0 ? rawTitle.slice(0, splitIdx) : rawTitle;
-				var sourceText = splitIdx > 0 ? rawTitle.slice(splitIdx + 3) : '';
-				var dateText = (item.pubDate || '').slice(0, 10);
-				var metaText = [sourceText ? ('資料來源：' + sourceText) : '', dateText].filter(Boolean).join(' ｜ ');
-
+			items.forEach(function (item) {
 				var article = document.createElement('article');
 				article.className = 'col-lg-4 col-md-6 col-12 clearfix mb-4';
 
@@ -909,25 +895,31 @@
 				mediaWrap.className = 'media-wrapper';
 				var img = document.createElement('img');
 				img.className = 'img-fluid';
-				img.alt = titleText;
-				var thumb = (item.thumbnail && item.thumbnail.indexOf('https://') === 0) ? item.thumbnail : fallbackImgs[idx % fallbackImgs.length];
-				img.src = thumb;
-				img.onerror = function () { this.onerror = null; this.src = fallbackImgs[idx % fallbackImgs.length]; };
+				img.alt = item.title || '';
+				img.src = item.image || 'https://rsil.tw/images/blog/blog-post-1.jpg';
 				mediaWrap.appendChild(img);
 
 				var content = document.createElement('div');
 				content.className = 'content';
+
+				if (item.region) {
+					var badge = document.createElement('span');
+					badge.className = 'news-region-badge';
+					badge.textContent = item.region;
+					content.appendChild(badge);
+				}
 
 				var h3 = document.createElement('h3');
 				var titleLink = document.createElement('a');
 				titleLink.href = item.link || 'https://rsil.tw/blog';
 				titleLink.target = '_blank';
 				titleLink.rel = 'noopener noreferrer';
-				titleLink.textContent = titleText;
+				titleLink.textContent = item.title || '';
 				h3.appendChild(titleLink);
 
 				var p = document.createElement('p');
-				p.textContent = metaText || '太陽能與再生能源最新產業動態';
+				var meta = [item.source ? ('資料來源：' + item.source) : '', item.date || ''].filter(Boolean).join(' ｜ ');
+				p.textContent = meta || '太陽能與再生能源最新產業動態';
 
 				var btn = document.createElement('a');
 				btn.className = 'btn btn-transparent';
