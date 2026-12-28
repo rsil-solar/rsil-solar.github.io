@@ -548,7 +548,7 @@
               </div>
 
               <div class="calc-disclaimer">
-                ※ 注意：以上試算僅供初步參考，<strong>實際建置容量與收益須以現場勘查</strong>（屋頂結構、遮蔭、台電併網條件及當期公告躉購費率）為準。
+                ※ 費率依據：<a href="https://law.moea.gov.tw/LawContentSource.aspx?id=GL001913" target="_blank" rel="noopener noreferrer" style="color:#57cbcc;text-decoration:underline;">經濟部 <span id="res-fit-year">115年度</span>再生能源電能躉購費率（GL001913）</a>屋頂型級距（目前適用：<strong id="res-fit-rate">4.2505</strong> 元/度），發電量依台電各區平均容量因數與約 3 坪/kWp 估算。以上試算僅供初步參考，<strong>實際建置容量與收益須以現場勘查</strong>（屋頂結構、遮蔭、台電併網條件及最終核定費率）為準。
               </div>
 
               <div class="mt-3 text-right">
@@ -1061,9 +1061,38 @@
 	if (!pingSlider) return;
 
 	var mode = 'rent';
-	var sunHours = { north: 3.0, central: 3.5, south: 3.9 };
+	var sunHours = { north: 2.97, central: 3.30, south: 3.35 };
 	var regionLabels = { north: '北部', central: '中部', south: '南部' };
 	var latestSummary = '';
+	var fitTiers = [
+		{ max_kwp: 10, rate: 5.6279 },
+		{ max_kwp: 20, rate: 5.3819 },
+		{ max_kwp: 50, rate: 4.2505 },
+		{ max_kwp: 100, rate: 4.0459 },
+		{ max_kwp: 500, rate: 3.7152 },
+		{ max_kwp: null, rate: 3.6236 }
+	];
+
+	function getRoofFitRate(kwp) {
+		for (var i = 0; i < fitTiers.length; i++) {
+			if (fitTiers[i].max_kwp === null || kwp < fitTiers[i].max_kwp) {
+				return fitTiers[i].rate;
+			}
+		}
+		return 3.6236;
+	}
+
+	fetch('https://rsil.tw/data/fit-rates.json?t=' + Math.floor(Date.now() / 600000))
+		.then(function (r) { return r.ok ? r.json() : null; })
+		.then(function (d) {
+			if (d && Array.isArray(d.rooftop_tiers) && d.rooftop_tiers.length === 6) {
+				fitTiers = d.rooftop_tiers;
+				var yearEl = document.getElementById('res-fit-year');
+				if (yearEl && d.year) yearEl.textContent = d.year;
+				updateCalc();
+			}
+		})
+		.catch(function () {});
 
 	function updateCalc() {
 		var ping = parseInt(pingSlider.value, 10) || 100;
@@ -1071,7 +1100,7 @@
 		var kwp = Math.round((ping / 3) * 10) / 10;
 		var hours = sunHours[regionSelect.value] || 3.5;
 		var annualKwh = Math.round(kwp * hours * 365);
-		var feedInRate = 4.5;
+		var feedInRate = getRoofFitRate(kwp);
 		var annualGross = annualKwh * feedInRate;
 		var annualIncome = mode === 'rent' ? Math.round(annualGross * 0.10 / 1000) * 1000 : Math.round(annualGross / 1000) * 1000;
 		var total20y = annualIncome * 20;
@@ -1081,11 +1110,13 @@
 		document.getElementById('res-year-income').textContent = 'NT$ ' + annualIncome.toLocaleString();
 		document.getElementById('res-20y-income').textContent = 'NT$ ' + total20y.toLocaleString();
 		document.getElementById('res-income-label').textContent = mode === 'rent' ? '預估屋主年租金收益' : '預估年售電收入';
+		var rateEl = document.getElementById('res-fit-rate');
+		if (rateEl) rateEl.textContent = feedInRate.toFixed(4);
 
 		var modeName = mode === 'rent' ? '屋頂出租（免出資）' : '自建賣電（全額）';
 		latestSummary = {
 			subject: regionLabels[regionSelect.value] + ' 約 ' + ping + ' 坪（' + modeName + '）',
-			message: '【試算器帶入參考資料（實際以現場勘查為準）】\n' +
+			message: '【試算器帶入參考資料（依經濟部115年度躉購費率 ' + feedInRate.toFixed(4) + ' 元/度，實際以現場勘查為準）】\n' +
 				'地區：' + regionLabels[regionSelect.value] + '\n' +
 				'屋頂坪數：約 ' + ping + ' 坪\n' +
 				'合作模式：' + modeName + '\n' +
