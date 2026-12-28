@@ -523,8 +523,8 @@
               <div class="row">
                 <div class="col-6 mb-3">
                   <div class="calc-stat-box">
-                    <div class="calc-stat-num" id="res-kwp">33 kWp</div>
-                    <div class="calc-stat-label">預估可建置容量</div>
+                    <div class="calc-stat-num" id="res-kwp">40 kWp</div>
+                    <div class="calc-stat-label" id="res-kwp-label">預估可建置容量（約 73 片 550W）</div>
                   </div>
                 </div>
                 <div class="col-6 mb-3">
@@ -548,7 +548,7 @@
               </div>
 
               <div class="calc-disclaimer">
-                ※ 費率依據：<a href="https://law.moea.gov.tw/LawContentSource.aspx?id=GL001913" target="_blank" rel="noopener noreferrer" style="color:#57cbcc;text-decoration:underline;">經濟部 <span id="res-fit-year">115年度</span>再生能源電能躉購費率（GL001913）</a>屋頂型級距（目前適用：<strong id="res-fit-rate">4.2505</strong> 元/度），發電量依台電各區平均容量因數與約 3 坪/kWp 估算。以上試算僅供初步參考，<strong>實際建置容量與收益須以現場勘查</strong>（屋頂結構、遮蔭、台電併網條件及最終核定費率）為準。
+                ※ 費率依據：<a href="https://law.moea.gov.tw/LawContentSource.aspx?id=GL001913" target="_blank" rel="noopener noreferrer" style="color:#57cbcc;text-decoration:underline;">經濟部 <span id="res-fit-year">115年度</span>再生能源電能躉購費率（GL001913）</a>屋頂型級距（目前適用：<strong id="res-fit-rate">4.2505</strong> 元/度），容量與發電量依約 2.5 坪/kWp（550W 模組）及台電各區平均容量因數估算。以上試算僅供初步參考，<strong>實際建置容量與收益須以現場勘查</strong>（屋頂結構、遮蔭、台電併網條件及最終核定費率）為準。
               </div>
 
               <div class="mt-3 text-right">
@@ -1097,8 +1097,9 @@
 	function updateCalc() {
 		var ping = parseInt(pingSlider.value, 10) || 100;
 		pingVal.textContent = ping.toLocaleString();
-		var kwp = Math.round((ping / 3) * 10) / 10;
-		var hours = sunHours[regionSelect.value] || 3.5;
+		var kwp = Math.round((ping / 2.5) * 10) / 10;
+		var panels = Math.round((kwp * 1000) / 550);
+		var hours = sunHours[regionSelect.value] || 3.30;
 		var annualKwh = Math.round(kwp * hours * 365);
 		var feedInRate = getRoofFitRate(kwp);
 		var annualGross = annualKwh * feedInRate;
@@ -1106,6 +1107,8 @@
 		var total20y = annualIncome * 20;
 
 		document.getElementById('res-kwp').textContent = kwp + ' kWp';
+		var kwpLabelEl = document.getElementById('res-kwp-label');
+		if (kwpLabelEl) kwpLabelEl.textContent = '預估可建置容量（約 ' + panels.toLocaleString() + ' 片 550W）';
 		document.getElementById('res-kwh').textContent = annualKwh.toLocaleString() + ' 度';
 		document.getElementById('res-year-income').textContent = 'NT$ ' + annualIncome.toLocaleString();
 		document.getElementById('res-20y-income').textContent = 'NT$ ' + total20y.toLocaleString();
@@ -1120,7 +1123,7 @@
 				'地區：' + regionLabels[regionSelect.value] + '\n' +
 				'屋頂坪數：約 ' + ping + ' 坪\n' +
 				'合作模式：' + modeName + '\n' +
-				'初步預估容量：' + kwp + ' kWp｜年發電：' + annualKwh.toLocaleString() + ' 度\n' +
+				'初步預估容量：' + kwp + ' kWp（約 ' + panels.toLocaleString() + ' 片 550W 模組）｜年發電：' + annualKwh.toLocaleString() + ' 度\n' +
 				'預估年收益：NT$ ' + annualIncome.toLocaleString() + '（20年約 NT$ ' + total20y.toLocaleString() + '）\n' +
 				'想預約免費現場勘查與正式評估報告。'
 		};
