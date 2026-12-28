@@ -30,7 +30,7 @@
 
 	<!-- Custom stylesheet - for your changes -->
 	
-  <link rel="stylesheet" href="https://rsil.tw/css/custom.min.css" media="screen">
+  <link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228b" media="screen">
 
 	<!--Favicon-->
 	<link rel="shortcut icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
@@ -70,8 +70,8 @@
 
 <!-- Welcome Slider-->
 <section class="hero-area" style='background-image: url("https://rsil.tw/images/backgrounds/tesla-solar-hero.jpg")'>
-	<video class="hero-bg-video" autoplay muted loop playsinline poster="https://rsil.tw/images/backgrounds/tesla-solar-hero.jpg">
-		<source src="https://rsil.tw/videos/hero-bg.mp4" type="video/mp4">
+	<video class="hero-bg-video" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;" autoplay muted loop playsinline poster="https://rsil.tw/images/backgrounds/tesla-solar-hero.jpg">
+		<source src="https://rsil.tw/videos/hero-bg.mp4?v=20261228b" type="video/mp4">
 	</video>
 
 	<div class="block">
@@ -656,6 +656,7 @@
 			</div>
 			<!-- /section title -->
 
+			<div id="latest-news-grid" class="row w-100 mx-0">
 			
 			<article class="col-lg-4 col-md-6 col-12 clearfix wow fadeInUp mb-4" data-wow-duration="500ms">
   <div class="post-block">
@@ -701,7 +702,7 @@
   </div>
 </article>
 
-			
+			</div>
 
 			<div class="all-post text-center col-lg-12">
 				<a class="btn btn-main" href="https://rsil.tw/blog">顯示全部消息</a>
@@ -807,10 +808,6 @@
 						
 						<li class="list-inline-item"><a href="https://www.facebook.com/rsil.tw"><i class="ti-facebook"></i></a></li>
 						
-						<li class="list-inline-item"><a href="https://twitter.com/rsiltw"><i class="ti-twitter-alt"></i></a></li>
-						
-						<li class="list-inline-item"><a href="https://www.instagram.com/rsil.tw/"><i class="ti-instagram"></i></a></li>
-						
 						<li class="list-inline-item"><a href="https://t.me/rsiltw"><i class="ti-bolt"></i></a></li>
 						
 						<li class="list-inline-item"><a href="https://line.me/ti/p/@365irmkh"><i class="ti-link"></i></a></li>
@@ -877,6 +874,81 @@
 		}
 	})(jQuery);
 </script>
+<script>
+(function () {
+	var grid = document.getElementById('latest-news-grid');
+	if (!grid) return;
+	var rssUrl = 'https://news.google.com/rss/search?q=' + encodeURIComponent('太陽能 綠能 when:30d') + '&hl=zh-TW&gl=TW&ceid=TW:zh-Hant';
+	var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(rssUrl);
+	var fallbackImgs = [
+		'https://rsil.tw/images/blog/blog-post-1.jpg',
+		'https://rsil.tw/images/blog/blog-post-2.jpg',
+		'https://rsil.tw/images/blog/blog-post-3.jpg'
+	];
+	fetch(apiUrl)
+		.then(function (res) { return res.ok ? res.json() : null; })
+		.then(function (data) {
+			if (!data || data.status !== 'ok' || !Array.isArray(data.items) || data.items.length === 0) return;
+			var items = data.items.slice(0, 3);
+			grid.innerHTML = '';
+			items.forEach(function (item, idx) {
+				var rawTitle = item.title || '';
+				var splitIdx = rawTitle.lastIndexOf(' - ');
+				var titleText = splitIdx > 0 ? rawTitle.slice(0, splitIdx) : rawTitle;
+				var sourceText = splitIdx > 0 ? rawTitle.slice(splitIdx + 3) : '';
+				var dateText = (item.pubDate || '').slice(0, 10);
+				var metaText = [sourceText ? ('資料來源：' + sourceText) : '', dateText].filter(Boolean).join(' ｜ ');
+
+				var article = document.createElement('article');
+				article.className = 'col-lg-4 col-md-6 col-12 clearfix mb-4';
+
+				var postBlock = document.createElement('div');
+				postBlock.className = 'post-block';
+
+				var mediaWrap = document.createElement('div');
+				mediaWrap.className = 'media-wrapper';
+				var img = document.createElement('img');
+				img.className = 'img-fluid';
+				img.alt = titleText;
+				var thumb = (item.thumbnail && item.thumbnail.indexOf('https://') === 0) ? item.thumbnail : fallbackImgs[idx % fallbackImgs.length];
+				img.src = thumb;
+				img.onerror = function () { this.onerror = null; this.src = fallbackImgs[idx % fallbackImgs.length]; };
+				mediaWrap.appendChild(img);
+
+				var content = document.createElement('div');
+				content.className = 'content';
+
+				var h3 = document.createElement('h3');
+				var titleLink = document.createElement('a');
+				titleLink.href = item.link || 'https://rsil.tw/blog';
+				titleLink.target = '_blank';
+				titleLink.rel = 'noopener noreferrer';
+				titleLink.textContent = titleText;
+				h3.appendChild(titleLink);
+
+				var p = document.createElement('p');
+				p.textContent = metaText || '太陽能與再生能源最新產業動態';
+
+				var btn = document.createElement('a');
+				btn.className = 'btn btn-transparent';
+				btn.href = item.link || 'https://rsil.tw/blog';
+				btn.target = '_blank';
+				btn.rel = 'noopener noreferrer';
+				btn.textContent = '閱讀更多';
+
+				content.appendChild(h3);
+				content.appendChild(p);
+				content.appendChild(btn);
+				postBlock.appendChild(mediaWrap);
+				postBlock.appendChild(content);
+				article.appendChild(postBlock);
+				grid.appendChild(article);
+			});
+		})
+		.catch(function () {});
+})();
+</script>
+
 </body>
 
 </html>
