@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch latest 100 solar news (Taiwan, USA, Canada) and update data/solar-news.json & blog/index.html."""
+"""Fetch latest 100 Traditional Chinese solar news (Taiwan, USA, Canada) and update data/solar-news.json & blog/index.html."""
 
 from __future__ import annotations
 
@@ -7,6 +7,8 @@ import email.utils
 import html
 import json
 import pathlib
+import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -16,9 +18,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 TW_TZ = timezone(timedelta(hours=8))
 
 FEEDS = [
-    ("台灣", "https://news.google.com/rss/search?q=" + urllib.parse.quote("太陽能 綠能") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", 34),
-    ("美國", "https://news.google.com/rss/search?q=" + urllib.parse.quote("solar energy OR solar power") + "&hl=en-US&gl=US&ceid=US:en", 33),
-    ("加拿大", "https://news.google.com/rss/search?q=" + urllib.parse.quote("solar energy OR solar power Canada") + "&hl=en-CA&gl=CA&ceid=CA:en", 33),
+    ("台灣", "https://news.google.com/rss/search?q=" + urllib.parse.quote("台灣 太陽能 OR 綠能 OR 光電") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", 40),
+    ("美國", "https://news.google.com/rss/search?q=" + urllib.parse.quote("美國 太陽能 OR 美國 綠能") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", 30),
+    ("加拿大", "https://news.google.com/rss/search?q=" + urllib.parse.quote("加拿大 太陽能 OR 加拿大 綠能 OR 再生能源") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", 30),
+    ("台灣", "https://news.google.com/rss/search?q=" + urllib.parse.quote("太陽能 發電 儲能") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", 40),
 ]
 
 FALLBACK_IMAGES = [
@@ -26,6 +29,10 @@ FALLBACK_IMAGES = [
     "https://rsil.tw/images/blog/blog-post-2.jpg",
     "https://rsil.tw/images/blog/blog-post-3.jpg",
 ]
+
+
+def has_cjk(text: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", text))
 
 
 def fetch_rss(region: str, url: str) -> list[dict]:
@@ -48,6 +55,10 @@ def fetch_rss(region: str, url: str) -> list[dict]:
         else:
             title = raw_title
 
+        title = title.strip()
+        if not title or not link or not has_cjk(title):
+            continue
+
         try:
             dt = email.utils.parsedate_to_datetime(pub_raw)
             if dt.tzinfo is None:
@@ -56,15 +67,14 @@ def fetch_rss(region: str, url: str) -> list[dict]:
         except Exception:
             dt_tw = datetime.now(TW_TZ)
 
-        if title and link:
-            items.append({
-                "region": region,
-                "title": title.strip(),
-                "source": source,
-                "link": link,
-                "date": dt_tw.strftime("%Y-%m-%d"),
-                "timestamp": int(dt_tw.timestamp()),
-            })
+        items.append({
+            "region": region,
+            "title": title,
+            "source": source,
+            "link": link,
+            "date": dt_tw.strftime("%Y-%m-%d"),
+            "timestamp": int(dt_tw.timestamp()),
+        })
     return items
 
 
@@ -79,6 +89,7 @@ def collect_100_news() -> list[dict]:
         except Exception as exc:
             print(f"Warning: failed to fetch {region}: {exc}")
             continue
+        time.sleep(1.5)
         fetched.sort(key=lambda x: x["timestamp"], reverse=True)
         count = 0
         for item in fetched:
@@ -86,7 +97,7 @@ def collect_100_news() -> list[dict]:
             if key in seen_titles:
                 continue
             seen_titles.add(key)
-            if count < quota:
+            if count < quota and len(selected) < 100:
                 selected.append(item)
                 count += 1
             else:
@@ -253,7 +264,7 @@ def main() -> None:
 
     blog_html = render_blog_html(items, updated_str)
     (ROOT / "blog" / "index.html").write_text(blog_html, encoding="utf-8")
-    print(f"Generated {len(items)} news items at {updated_str}")
+    print(f"Generated {len(items)} Chinese news items at {updated_str}")
 
 
 if __name__ == "__main__":
