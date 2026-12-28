@@ -157,6 +157,13 @@ def render_blog_html(items: list[dict], updated_str: str) -> str:
 \t<link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228d" media="screen">
 \t<link rel="shortcut icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
 \t<link rel="icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
+\t<script async src="https://www.googletagmanager.com/gtag/js?id=G-LRXBMYQ69X"></script>
+\t<script>
+\t  window.dataLayer = window.dataLayer || [];
+\t  function gtag(){{dataLayer.push(arguments);}}
+\t  gtag('js', new Date());
+\t  gtag('config', 'G-LRXBMYQ69X');
+\t</script>
 </head>
 <body id="body" data-spy="scroll" data-target=".navbar" data-offset="55">
   <div id="content">
