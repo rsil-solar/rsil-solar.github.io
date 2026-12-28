@@ -1,0 +1,317 @@
+/**
+ * 紅盾國際 (rsil.tw) - AI 太陽能顧問浮動客服 Widget
+ * 1. Shadow DOM 樣式完全隔離，不影響主站 CSS。
+ * 2. 支援雙模式：設定 window.RSIL_AI_CONFIG.workerUrl 時呼叫 Cloudflare Worker；否則使用內建紅盾即時知識庫與坪數試算引擎。
+ * 3. 嚴格遵守紅盾準則：依經濟部 GL001913 費率與 2.5 坪/kWp（550W）試算，並註明實際容量與收益以現場勘查為準。
+ */
+(function () {
+  'use strict';
+
+  if (window.__RSIL_AI_WIDGET_LOADED__) return;
+  window.__RSIL_AI_WIDGET_LOADED__ = true;
+
+  const cfg = window.RSIL_AI_CONFIG || {};
+  const WORKER_URL = (cfg.workerUrl || '').replace(/\/+$/, '');
+
+  const CHIPS = [
+    { label: '屋頂出租要出錢嗎？', query: '屋頂出租裝太陽能真的不用出錢嗎？' },
+    { label: '100坪能賺多少？', query: '我家屋頂大約 100 坪，可以裝多少容量、一年大概有多少收益？' },
+    { label: '裝太陽能會漏水嗎？', query: '廠房或鐵皮屋頂裝太陽能會不會漏水？' },
+    { label: '115年收購費率', query: '現在台電 115 年最新的太陽能收購費率是多少？' },
+    { label: '預約免費勘查', query: '我想預約紅盾免費現場勘查，該怎麼聯繫？' }
+  ];
+
+  function getFitRate(kwp) {
+    if (kwp < 10) return 5.6279;
+    if (kwp < 20) return 5.3819;
+    if (kwp < 50) return 4.2505;
+    if (kwp < 100) return 4.0459;
+    if (kwp < 500) return 3.7152;
+    return 3.6236;
+  }
+
+  function localReply(text) {
+    const q = (text || '').trim();
+    const low = q.toLowerCase();
+
+    const pingMatch = q.match(/(\d{2,4})\s*坪/);
+    if (pingMatch) {
+      const ping = parseInt(pingMatch[1], 10);
+      if (ping >= 10 && ping <= 10000) {
+        const kwp = Math.round((ping / 2.5) * 10) / 10;
+        const panels = Math.round((kwp * 1000) / 550);
+        const annualKwh = Math.round(kwp * 3.30 * 365);
+        const rate = getFitRate(kwp);
+        const gross = Math.round((annualKwh * rate) / 1000) * 1000;
+        const rent = Math.round((gross * 0.10) / 1000) * 1000;
+        return (
+          `以您提到的約 ${ping.toLocaleString()} 坪屋頂（中部平均日照基準）初步估算：\n` +
+          `• 預估可建置容量：約 ${kwp} kWp（約 ${panels.toLocaleString()} 片 550W 模組）\n` +
+          `• 預估年發電量：約 ${annualKwh.toLocaleString()} 度\n` +
+          `• 適用經濟部 115 年度費率（GL001913）：${rate.toFixed(4)} 元/度\n` +
+          `• 自建賣電預估年收入：約 NT$ ${gross.toLocaleString()} / 年\n` +
+          `• 屋頂出租（免出資，按 10% 估算）預估年租金：約 NT$ ${rent.toLocaleString()} / 年\n\n` +
+          `※ 實際建置容量與收益仍須以現場勘查（屋頂結構、遮蔭、台電併網條件）為準，歡迎點擊下方按鈕預約免費評估！`
+        );
+      }
+    }
+
+    if (/漏水|防水|鐵皮|浪板|破壞|颱風|地震/.test(q)) {
+      return (
+        '正規施工不會造成漏水，反而能保護屋頂：\n' +
+        '• 鐵皮浪板屋頂會使用「專用夾具」免鑽孔鎖固；RC 水泥屋頂則以化學錨栓搭配多層專業防水封膠處理。\n' +
+        '• 太陽能板能直接幫屋頂遮陽擋雨，通常可讓室內降溫 3–5°C，並延緩鐵皮鏽蝕與防水層老化。\n' +
+        '• 紅盾案場皆符合抗風抗震規範並投保產險，搭配自動化即時監控與定時維運。'
+      );
+    }
+
+    if (/出錢|免費|成本|價格|多少錢|租|分潤/.test(q)) {
+      return (
+        '紅盾提供兩種主要合作模式：\n' +
+        '1. 【屋頂出租（免出資）】：從勘查、申請、建置、保險到 20 年維運皆由合作團隊全額負擔，屋主零出資即可領取長期穩定租金與免費隔熱降溫。\n' +
+        '2. 【自建賣電（全額自營）】：享有台電 20 年保證收購完整售電收益，實際造價須依屋頂結構與現場勘查報價。\n\n' +
+        '您也可以告訴我您的屋頂大約「幾坪」（例如：150坪），我馬上幫您試算！'
+      );
+    }
+
+    if (/費率|台電|一度|價格|收購|gl001913|115/.test(low)) {
+      return (
+        '依據經濟部 115 年度再生能源電能躉購費率（GL001913）屋頂型上限費率：\n' +
+        '• 1–10 kWp：5.6279 元/度\n' +
+        '• 10–20 kWp：5.3819 元/度\n' +
+        '• 20–50 kWp：4.2505 元/度\n' +
+        '• 50–100 kWp：4.0459 元/度\n' +
+        '• 100–500 kWp：3.7152 元/度\n' +
+        '• 500 kWp 以上：3.6236 元/度\n\n' +
+        '實際核定費率以台電併網審查及完工期別為準。'
+      );
+    }
+
+    if (/聯絡|聯繫|預約|勘查|電話|line|地址|台中|苗栗|彰化|桃園/.test(low)) {
+      return (
+        '歡迎預約紅盾免費現場勘查與收益評估報告：\n' +
+        '• 電話：+886-04-2292-9987\n' +
+        '• LINE 官方：@365irmkh\n' +
+        '• Email：rsil.tw@gmail.com\n' +
+        '• 地址：台中市西屯區河南路二段 40-8 號 8 樓之 12\n\n' +
+        '您也可以直接點下方「預約免費勘查 →」留下稱呼、電話與屋頂坪數，我們將盡快與您聯繫！'
+      );
+    }
+
+    if (/賺多少|收益|發電|容量|試算|幾度/.test(q)) {
+      return (
+        '屋頂收益主要取決於「可用坪數（約 2.5 坪 = 1 kWp，使用 550W 模組）」、「所在縣市日照（北 2.97 / 中 3.30 / 南 3.35 度/kW/日）」與「經濟部 115 年度躉購費率」。\n\n' +
+        '您可以直接輸入您的屋頂坪數（例如：「200坪」），或點擊下方「前往 30 秒試算 →」拉動滑桿即時看結果！'
+      );
+    }
+
+    return (
+      '感謝詢問紅盾國際！您可以問我：\n' +
+      '• 直接輸入屋頂坪數（例如「150坪」），我幫您試算容量與年收益\n' +
+      '• 免出資屋頂出租 vs 自建賣電差異\n' +
+      '• 裝太陽能防漏水與抗颱做法\n' +
+      '• 經濟部 115 年度最新太陽能躉購費率\n\n' +
+      '※ 實際建置容量與收益須以現場勘查為準。'
+    );
+  }
+
+  const host = document.createElement('div');
+  host.id = 'rsil-ai-concierge-host';
+  document.body.appendChild(host);
+
+  const shadow = host.attachShadow({ mode: 'open' });
+  shadow.innerHTML = `
+    <style>
+      :host { all: initial; font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .fab {
+        position: fixed; right: 22px; bottom: 22px; z-index: 99999;
+        display: flex; align-items: center; gap: 9px;
+        background: linear-gradient(135deg, #1d2024 0%, #292f36 100%);
+        color: #fff; border: 1px solid rgba(87, 203, 204, 0.65);
+        border-radius: 999px; padding: 11px 18px; cursor: pointer;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+        font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .fab:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(87, 203, 204, 0.25); }
+      .fab-dot {
+        width: 9px; height: 9px; border-radius: 50%; background: #57cbcc;
+        box-shadow: 0 0 8px #57cbcc;
+      }
+      .panel {
+        position: fixed; right: 22px; bottom: 78px; z-index: 99999;
+        width: min(370px, calc(100vw - 28px)); height: min(530px, calc(100vh - 110px));
+        background: #1d2024; color: #f3f5f7;
+        border: 1px solid rgba(87, 203, 204, 0.35); border-radius: 14px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+        display: none; flex-direction: column; overflow: hidden;
+      }
+      .panel.open { display: flex; }
+      .header {
+        background: #292f36; padding: 14px 16px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        display: flex; justify-content: space-between; align-items: center;
+      }
+      .title { font-size: 15px; font-weight: 700; color: #fff; }
+      .subtitle { font-size: 11px; color: #57cbcc; margin-top: 2px; }
+      .close-btn {
+        background: transparent; border: none; color: rgba(255,255,255,0.7);
+        font-size: 20px; line-height: 1; cursor: pointer; padding: 4px;
+      }
+      .close-btn:hover { color: #fff; }
+      .messages {
+        flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px;
+      }
+      .msg {
+        max-width: 86%; padding: 10px 13px; border-radius: 12px;
+        font-size: 13.5px; line-height: 1.6; white-space: pre-wrap; word-break: break-word;
+      }
+      .msg.bot {
+        align-self: flex-start; background: #292f36; color: #e9edf2;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .msg.user {
+        align-self: flex-end; background: #57cbcc; color: #1d2024; font-weight: 500;
+      }
+      .chips {
+        padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 6px;
+        border-top: 1px solid rgba(255, 255, 255, 0.06); background: #22262b;
+      }
+      .chip {
+        background: transparent; color: #57cbcc; border: 1px solid rgba(87, 203, 204, 0.4);
+        border-radius: 999px; padding: 4px 10px; font-size: 12px; cursor: pointer;
+      }
+      .chip:hover { background: rgba(87, 203, 204, 0.16); }
+      .actions {
+        padding: 6px 12px; display: flex; gap: 8px; background: #22262b;
+      }
+      .action-link {
+        flex: 1; text-align: center; font-size: 12px; padding: 6px 8px;
+        border-radius: 6px; border: 1px solid rgba(255,255,255,0.18);
+        color: #fff; background: #292f36; cursor: pointer; text-decoration: none;
+      }
+      .action-link:hover { border-color: #57cbcc; color: #57cbcc; }
+      .input-row {
+        display: flex; gap: 8px; padding: 10px 12px; background: #292f36;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .input-row input {
+        flex: 1; background: #1d2024; color: #fff; border: 1px solid rgba(255,255,255,0.18);
+        border-radius: 8px; padding: 8px 11px; font-size: 13.5px; outline: none;
+      }
+      .input-row input:focus { border-color: #57cbcc; }
+      .input-row button {
+        background: #57cbcc; color: #1d2024; border: none; border-radius: 8px;
+        padding: 0 14px; font-size: 13.5px; font-weight: 700; cursor: pointer;
+      }
+    </style>
+    <button class="fab" id="rsil-fab" type="button" aria-label="開啟 AI 太陽能顧問">
+      <span class="fab-dot"></span>
+      <span>AI 太陽能顧問</span>
+    </button>
+    <div class="panel" id="rsil-panel" role="dialog" aria-label="紅盾國際 AI 太陽能顧問">
+      <div class="header">
+        <div>
+          <div class="title">紅盾 AI 太陽能顧問</div>
+          <div class="subtitle">${WORKER_URL ? '即時 AI 連線中 · 經濟部 GL001913' : '24H 智慧試算與常見問題解答'}</div>
+        </div>
+        <button class="close-btn" id="rsil-close" type="button" aria-label="關閉">×</button>
+      </div>
+      <div class="messages" id="rsil-messages"></div>
+      <div class="chips" id="rsil-chips"></div>
+      <div class="actions">
+        <button class="action-link" id="rsil-go-calc" type="button">前往 30 秒試算 →</button>
+        <button class="action-link" id="rsil-go-contact" type="button">預約免費勘查 →</button>
+      </div>
+      <form class="input-row" id="rsil-form">
+        <input type="text" id="rsil-input" placeholder="輸入屋頂坪數（如 120坪）或任何問題..." autocomplete="off" />
+        <button type="submit">送出</button>
+      </form>
+    </div>
+  `;
+
+  const fab = shadow.getElementById('rsil-fab');
+  const panel = shadow.getElementById('rsil-panel');
+  const closeBtn = shadow.getElementById('rsil-close');
+  const messagesEl = shadow.getElementById('rsil-messages');
+  const chipsEl = shadow.getElementById('rsil-chips');
+  const formEl = shadow.getElementById('rsil-form');
+  const inputEl = shadow.getElementById('rsil-input');
+
+  function addMessage(role, text) {
+    const div = document.createElement('div');
+    div.className = 'msg ' + role;
+    div.textContent = text;
+    messagesEl.appendChild(div);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+
+  addMessage(
+    'bot',
+    '您好！我是紅盾國際 AI 太陽能顧問。\n您可以直接輸入屋頂坪數（例如「150坪」），或點下方常見問題，我立刻幫您解答！\n\n※ 實際建置容量與收益須以現場勘查為準。'
+  );
+
+  CHIPS.forEach(function (c) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'chip';
+    btn.textContent = c.label;
+    btn.addEventListener('click', function () {
+      sendQuery(c.query);
+    });
+    chipsEl.appendChild(btn);
+  });
+
+  async function sendQuery(query) {
+    const clean = (query || '').trim();
+    if (!clean) return;
+    addMessage('user', clean);
+
+    if (WORKER_URL) {
+      try {
+        const res = await fetch(WORKER_URL + '/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: clean, lang: 'zh-TW' })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.reply) {
+            addMessage('bot', data.reply);
+            return;
+          }
+        }
+      } catch (_) {}
+    }
+
+    setTimeout(function () {
+      addMessage('bot', localReply(clean));
+    }, 180);
+  }
+
+  fab.addEventListener('click', function () {
+    panel.classList.toggle('open');
+    if (panel.classList.contains('open')) inputEl.focus();
+  });
+  closeBtn.addEventListener('click', function () {
+    panel.classList.remove('open');
+  });
+  formEl.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const val = inputEl.value;
+    inputEl.value = '';
+    sendQuery(val);
+  });
+
+  function scrollToSection(id) {
+    panel.classList.remove('open');
+    const el = document.querySelector(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  }
+  shadow.getElementById('rsil-go-calc').addEventListener('click', function () {
+    scrollToSection('#calculator');
+  });
+  shadow.getElementById('rsil-go-contact').addEventListener('click', function () {
+    scrollToSection('#contact');
+  });
+})();
