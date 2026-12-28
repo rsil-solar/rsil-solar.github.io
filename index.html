@@ -30,7 +30,7 @@
 
 	<!-- Custom stylesheet - for your changes -->
 	
-  <link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228d" media="screen">
+  <link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228e" media="screen">
 
 	<!--Favicon-->
 	<link rel="shortcut icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
@@ -76,7 +76,7 @@
 
 	<div class="block">
 		
-		<h1>節能減碳，創造利潤</h1>
+		<h1>讓閒置屋頂，成為 20 年穩定現金流</h1>
 		
 		<p>
 			
@@ -95,9 +95,11 @@
     		<span class="letter">W</span><span>AN</span>
     		
 		</p>
+
+		<p class="hero-sub-tagline">免出資建置 · 隔熱降溫 3–5°C · 台電 20 年保證收購</p>
 		
 		
-		<a href="#pricing" class="btn btn-transparent page-scroll">合作方案</a>
+		<a href="#calculator" class="btn btn-transparent page-scroll">30 秒試算屋頂收益</a>
 		
 		
 	</div>
@@ -472,6 +474,95 @@
 
 
 
+<!-- Start Solar Calculator Section -->
+<section id="calculator" class="section section-bg">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-12">
+        <div class="title text-center">
+          <h2>屋頂太陽能 <span class="color">30 秒收益試算</span></h2>
+          <div class="border-meghna"></div>
+          <p class="mt-3" style="opacity:.8;font-size:15px;">調整屋頂坪數與地區，立即預估發電量與 20 年收益潛力</p>
+        </div>
+      </div>
+
+      <div class="col-lg-10">
+        <div class="calc-card">
+          <div class="row align-items-center">
+            <div class="col-md-5 mb-4 mb-md-0">
+              <div class="mb-4">
+                <div class="calc-label">
+                  <span>屋頂大約坪數</span>
+                  <span class="calc-val-highlight"><span id="calc-ping-val">100</span> 坪</span>
+                </div>
+                <input type="range" id="calc-ping" class="calc-range" min="30" max="1000" step="10" value="100">
+                <div class="d-flex justify-content-between" style="font-size:12px;opacity:.6;">
+                  <span>30 坪</span><span>500 坪</span><span>1,000 坪</span>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label class="calc-label" for="calc-region">案場地區</label>
+                <select id="calc-region" class="calc-select">
+                  <option value="north">北部（桃園 / 新竹 / 台北）</option>
+                  <option value="central" selected>中部（苗栗 / 台中 / 彰化 / 南投）</option>
+                  <option value="south">南部（雲林 / 嘉義 / 台南 / 高雄 / 屏東）</option>
+                </select>
+              </div>
+
+              <div>
+                <div class="calc-label">合作模式</div>
+                <div class="calc-mode-group">
+                  <button type="button" class="calc-mode-btn active" data-mode="rent">屋頂出租（免出資）</button>
+                  <button type="button" class="calc-mode-btn" data-mode="own">自建賣電（全額）</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-7">
+              <div class="row">
+                <div class="col-6 mb-3">
+                  <div class="calc-stat-box">
+                    <div class="calc-stat-num" id="res-kwp">33 kWp</div>
+                    <div class="calc-stat-label">預估可建置容量</div>
+                  </div>
+                </div>
+                <div class="col-6 mb-3">
+                  <div class="calc-stat-box">
+                    <div class="calc-stat-num" id="res-kwh">42,158 度</div>
+                    <div class="calc-stat-label">預估年發電量</div>
+                  </div>
+                </div>
+                <div class="col-6 mb-3">
+                  <div class="calc-stat-box">
+                    <div class="calc-stat-num" id="res-year-income">NT$ 19,000</div>
+                    <div class="calc-stat-label" id="res-income-label">預估屋主年租金收益</div>
+                  </div>
+                </div>
+                <div class="col-6 mb-3">
+                  <div class="calc-stat-box">
+                    <div class="calc-stat-num" id="res-20y-income">NT$ 380,000</div>
+                    <div class="calc-stat-label">20 年預估累積收益</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-disclaimer">
+                ※ 注意：以上試算僅供初步參考，<strong>實際建置容量與收益須以現場勘查</strong>（屋頂結構、遮蔭、台電併網條件及當期公告躉購費率）為準。
+              </div>
+
+              <div class="mt-3 text-right">
+                <a href="#contact" id="calc-apply-btn" class="btn btn-main page-scroll">將此試算結果帶入免費評估 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /calculator -->
+
 <!-- Start Pricing section -->
 <section id="pricing" class="pricing section">
   <div class="container">
@@ -724,8 +815,8 @@
 			<div class="col-lg-12">
 				<!-- section title -->
 				<div class="title text-center wow fadeIn" data-wow-duration="500ms">
-					<h2> 聯繫紅盾 <span class="color">
-							  </span></h2>
+					<h2> 免費預約 <span class="color">
+							  屋頂勘查與收益評估</span></h2>
 					<div class="border-meghna"></div>
 				</div>
 			</div>
@@ -765,20 +856,23 @@
 				<form id="contact-form" class="form-meghna" method="post" action="#" role="form">
 					<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;" aria-hidden="true">
 					<div class="form-group">
-						<input type="text" placeholder="姓名" class="form-control" name="name" id="name" required>
+						<input type="text" placeholder="您的稱呼 / 公司名稱" class="form-control" name="name" id="name" required>
 					</div>
 					<div class="form-group">
-						<input type="email" placeholder="Email" class="form-control" name="email" id="email" required>
+						<input type="text" placeholder="聯絡電話 / LINE ID（方便與您聯繫）" class="form-control" name="phone" id="phone" required>
 					</div>
 					<div class="form-group">
-						<input type="text" placeholder="主旨" class="form-control" name="subject" id="subject" required>
+						<input type="email" placeholder="Email（選填，寄送評估報告用）" class="form-control" name="email" id="email">
 					</div>
 					<div class="form-group">
-						<textarea rows="6" placeholder="內容" class="form-control" name="message" id="message" required></textarea>
+						<input type="text" placeholder="屋頂縣市與大約坪數（例：台中西屯 120 坪）" class="form-control" name="subject" id="subject" required>
+					</div>
+					<div class="form-group">
+						<textarea rows="5" placeholder="補充說明（屋頂類型、現況或想了解的合作方案）" class="form-control" name="message" id="message" required></textarea>
 					</div>
 					<div id="cf-submit">
 						<button type="submit" id="contact-submit" class="btn btn-transparent btn-block"
-							value="送出">送出</button>
+							value="送出">免費取得屋頂評估報告</button>
 					</div>
 				</form>
 				<script>
@@ -957,6 +1051,73 @@
 })();
 </script>
 
+<script>
+(function () {
+	var pingSlider = document.getElementById('calc-ping');
+	var pingVal = document.getElementById('calc-ping-val');
+	var regionSelect = document.getElementById('calc-region');
+	var modeBtns = document.querySelectorAll('.calc-mode-btn');
+	var applyBtn = document.getElementById('calc-apply-btn');
+	if (!pingSlider) return;
+
+	var mode = 'rent';
+	var sunHours = { north: 3.0, central: 3.5, south: 3.9 };
+	var regionLabels = { north: '北部', central: '中部', south: '南部' };
+	var latestSummary = '';
+
+	function updateCalc() {
+		var ping = parseInt(pingSlider.value, 10) || 100;
+		pingVal.textContent = ping.toLocaleString();
+		var kwp = Math.round((ping / 3) * 10) / 10;
+		var hours = sunHours[regionSelect.value] || 3.5;
+		var annualKwh = Math.round(kwp * hours * 365);
+		var feedInRate = 4.5;
+		var annualGross = annualKwh * feedInRate;
+		var annualIncome = mode === 'rent' ? Math.round(annualGross * 0.10 / 1000) * 1000 : Math.round(annualGross / 1000) * 1000;
+		var total20y = annualIncome * 20;
+
+		document.getElementById('res-kwp').textContent = kwp + ' kWp';
+		document.getElementById('res-kwh').textContent = annualKwh.toLocaleString() + ' 度';
+		document.getElementById('res-year-income').textContent = 'NT$ ' + annualIncome.toLocaleString();
+		document.getElementById('res-20y-income').textContent = 'NT$ ' + total20y.toLocaleString();
+		document.getElementById('res-income-label').textContent = mode === 'rent' ? '預估屋主年租金收益' : '預估年售電收入';
+
+		var modeName = mode === 'rent' ? '屋頂出租（免出資）' : '自建賣電（全額）';
+		latestSummary = {
+			subject: regionLabels[regionSelect.value] + ' 約 ' + ping + ' 坪（' + modeName + '）',
+			message: '【試算器帶入參考資料（實際以現場勘查為準）】\n' +
+				'地區：' + regionLabels[regionSelect.value] + '\n' +
+				'屋頂坪數：約 ' + ping + ' 坪\n' +
+				'合作模式：' + modeName + '\n' +
+				'初步預估容量：' + kwp + ' kWp｜年發電：' + annualKwh.toLocaleString() + ' 度\n' +
+				'預估年收益：NT$ ' + annualIncome.toLocaleString() + '（20年約 NT$ ' + total20y.toLocaleString() + '）\n' +
+				'想預約免費現場勘查與正式評估報告。'
+		};
+	}
+
+	pingSlider.addEventListener('input', updateCalc);
+	regionSelect.addEventListener('change', updateCalc);
+	modeBtns.forEach(function (btn) {
+		btn.addEventListener('click', function () {
+			modeBtns.forEach(function (b) { b.classList.remove('active'); });
+			btn.classList.add('active');
+			mode = btn.getAttribute('data-mode');
+			updateCalc();
+		});
+	});
+
+	if (applyBtn) {
+		applyBtn.addEventListener('click', function () {
+			var subInput = document.getElementById('subject');
+			var msgInput = document.getElementById('message');
+			if (subInput && latestSummary.subject) subInput.value = latestSummary.subject;
+			if (msgInput && latestSummary.message) msgInput.value = latestSummary.message;
+		});
+	}
+
+	updateCalc();
+})();
+</script>
 </body>
 
 </html>
