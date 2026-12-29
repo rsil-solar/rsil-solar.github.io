@@ -219,7 +219,7 @@ def render_blog_html(items: list[dict], updated_str: str) -> str:
 \t\t\t\t<div class="social-icon">
 \t\t\t\t\t<ul class="list-inline">
 \t\t\t\t\t\t<li class="list-inline-item"><a href="https://www.facebook.com/rsil.tw"><i class="ti-facebook"></i></a></li>
-\t\t\t\t\t\t<li class="list-inline-item"><a href="https://t.me/rsiltw"><i class="ti-bolt"></i></a></li>
+\t\t\t\t\t\t<li class="list-inline-item"><a href="https://t.me/rsiltw_bot"><i class="ti-bolt"></i></a></li>
 \t\t\t\t\t\t<li class="list-inline-item"><a href="https://line.me/ti/p/@365irmkh"><i class="ti-link"></i></a></li>
 \t\t\t\t\t</ul>
 \t\t\t\t</div>
