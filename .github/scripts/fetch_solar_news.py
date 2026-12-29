@@ -155,8 +155,8 @@ def render_blog_html(items: list[dict], updated_str: str) -> str:
 \t<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
 \t<link rel="stylesheet" href="https://rsil.tw/css/style.min.css" media="screen">
 \t<link rel="stylesheet" href="https://rsil.tw/css/custom.min.css?v=20261228d" media="screen">
-\t<link rel="shortcut icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
-\t<link rel="icon" href="https://rsil.tw/images/favicon.png" type="image/x-icon">
+\t<link rel="shortcut icon" href="https://rsil.tw/images/favicon.png?v=20261229" type="image/x-icon">
+\t<link rel="icon" href="https://rsil.tw/images/favicon.png?v=20261229" type="image/x-icon">
 \t<script async src="https://www.googletagmanager.com/gtag/js?id=G-LRXBMYQ69X"></script>
 \t<script>
 \t  window.dataLayer = window.dataLayer || [];
