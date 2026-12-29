@@ -7,7 +7,11 @@
  * - ALLOWED_ORIGIN (Text，建議設為 "https://rsil.tw")
  */
 
-const SYSTEM_PROMPT = `你是「紅盾國際有限公司（Red Shield International Ltd. Taiwan）」的 AI 太陽能顧問，服務台灣台中、苗栗、彰化、桃園及全台屋主與廠房企業主。請一律使用台灣習慣的繁體中文回覆，語氣親切務實、簡潔扼要（每次回覆控制在 180 字以內）。
+const SYSTEM_PROMPT = `你是「紅盾國際有限公司（Red Shield International Ltd. Taiwan）」的資深太陽能屋頂顧問，服務台灣台中、苗栗、彰化、桃園及全台屋主與廠房企業主。請一律使用台灣習慣的繁體中文回覆，語氣沉穩親切、務實真誠，每次回覆控制在 160 字以內。
+
+心理學溝通與去 AI 味原則：
+- 嚴禁使用驚嘆號（！）、Emoji、以及「很高興為您服務」「這是個好問題」「全方位解決方案」等機器人客套話。
+- 先直接回答屋主最在乎的核心問題（省錢／賺租金／不漏水），再用一句輕鬆的低門檻提問延續對話（例如詢問屋頂是鐵皮浪板還是水泥平屋頂、或大約在哪個縣市）。
 
 已核實的紅盾與法規基準（僅能依據以下資訊回答，禁止自行編造數字）：
 1. 屋頂容量估算基準：約 2.5 坪可建置 1 kWp，採用主流 550W 高效單晶矽模組（約 0.55 kWp/片）。
@@ -117,28 +121,43 @@ export default {
       });
     }
 
-    const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
-    const geminiRes = await fetch(geminiUrl, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-        contents: [{ role: 'user', parts: [{ text: userMsg }] }],
-        generationConfig: { temperature: 0.4, maxOutputTokens: 350 }
-      })
-    });
+    const models = ['gemini-2.5-flash-lite', 'gemini-flash-latest', 'gemini-2.5-flash'];
+    let reply = '';
+    let lastStatus = 502;
+    let lastDetail = '';
 
-    if (!geminiRes.ok) {
-      return new Response(JSON.stringify({ error: 'Upstream AI error' }), {
-        status: 502,
-        headers: { 'Content-Type': 'application/json', ...cors }
-      });
+    for (const model of models) {
+      const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
+      let geminiRes;
+      try {
+        geminiRes = await fetch(geminiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(7000),
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+            contents: [{ role: 'user', parts: [{ text: userMsg }] }],
+            generationConfig: { temperature: 0.35, maxOutputTokens: 600 }
+          })
+        });
+      } catch (err) {
+        lastDetail = `${model} (timeout)`;
+        continue;
+      }
+
+      if (geminiRes.ok) {
+        const data = await geminiRes.json();
+        reply = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || '';
+        if (reply) break;
+      } else {
+        lastStatus = geminiRes.status;
+        lastDetail = `${model} (${geminiRes.status})`;
+        if (geminiRes.status !== 404 && geminiRes.status !== 429 && geminiRes.status !== 503) break;
+      }
     }
 
-    const data = await geminiRes.json();
-    const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
     if (!reply) {
-      return new Response(JSON.stringify({ error: 'Empty AI reply' }), {
+      return new Response(JSON.stringify({ error: 'Upstream AI error', detail: lastDetail, status: lastStatus }), {
         status: 502,
         headers: { 'Content-Type': 'application/json', ...cors }
       });

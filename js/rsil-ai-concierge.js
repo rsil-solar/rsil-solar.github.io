@@ -125,29 +125,48 @@
       :host { all: initial; font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif; }
       .fab {
         position: fixed; right: 22px; bottom: 22px; z-index: 99999;
-        display: flex; align-items: center; gap: 10px;
+        display: flex; align-items: center; gap: 12px;
         background: linear-gradient(135deg, #1d2024 0%, #292f36 100%);
-        color: #fff; border: 1px solid rgba(87, 203, 204, 0.65);
-        border-radius: 999px; padding: 7px 18px 7px 8px; cursor: pointer;
-        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
-        font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
+        color: #fff; border: 1.5px solid rgba(87, 203, 204, 0.7);
+        border-radius: 999px; padding: 6px 20px 6px 6px; cursor: pointer;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+        font-size: 14.5px; font-weight: 600; letter-spacing: 0.04em;
         transition: transform 0.2s ease, box-shadow 0.2s ease;
       }
-      .fab:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(87, 203, 204, 0.25); }
-      .fab-avatar-wrap { position: relative; width: 34px; height: 34px; flex-shrink: 0; }
+      .fab:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(87, 203, 204, 0.28); }
+      .fab-avatar-wrap { position: relative; width: 68px; height: 68px; flex-shrink: 0; }
       .fab-avatar {
-        width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
-        border: 2px solid #57cbcc; display: block;
+        width: 68px; height: 68px; border-radius: 50%; object-fit: cover;
+        object-position: center 20%;
+        border: 2.5px solid rgba(255, 255, 255, 0.92); display: block;
       }
       .fab-dot {
-        position: absolute; right: 0; bottom: 0;
-        width: 9px; height: 9px; border-radius: 50%; background: #57cbcc;
-        border: 1.5px solid #1d2024; box-shadow: 0 0 6px #57cbcc;
+        position: absolute; right: 2px; bottom: 2px;
+        width: 13px; height: 13px; border-radius: 50%; background: #34d399;
+        border: 2.5px solid #1d2024; box-shadow: 0 0 6px #34d399;
       }
-      .header-left { display: flex; align-items: center; gap: 11px; }
+      .header-left { display: flex; align-items: center; gap: 12px; }
       .header-avatar {
-        width: 38px; height: 38px; border-radius: 50%; object-fit: cover;
-        border: 2px solid #57cbcc; flex-shrink: 0;
+        width: 56px; height: 56px; border-radius: 50%; object-fit: cover;
+        object-position: center 20%;
+        border: 2px solid rgba(255, 255, 255, 0.9); flex-shrink: 0;
+      }
+      .typing-bubble {
+        align-self: flex-start; display: inline-flex; align-items: center; gap: 8px;
+        padding: 11px 15px; background: #292f36;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px; border-bottom-left-radius: 4px;
+      }
+      .typing-dots { display: inline-flex; align-items: center; gap: 5px; }
+      .typing-dots span {
+        width: 7px; height: 7px; border-radius: 50%; background: #57cbcc;
+        animation: rsil-typing 1.2s ease-in-out infinite;
+      }
+      .typing-dots span:nth-child(2) { animation-delay: 0.18s; }
+      .typing-dots span:nth-child(3) { animation-delay: 0.36s; }
+      @keyframes rsil-typing {
+        0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+        30% { opacity: 1; transform: translateY(-4px); }
       }
       .panel {
         position: fixed; right: 22px; bottom: 78px; z-index: 99999;
@@ -279,10 +298,20 @@
     chipsEl.appendChild(btn);
   });
 
+  function showTyping() {
+    const wrap = document.createElement('div');
+    wrap.className = 'typing-bubble';
+    wrap.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div>';
+    messagesEl.appendChild(wrap);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return wrap;
+  }
+
   async function sendQuery(query) {
     const clean = (query || '').trim();
     if (!clean) return;
     addMessage('user', clean);
+    const typingEl = showTyping();
 
     if (WORKER_URL) {
       try {
@@ -294,6 +323,7 @@
         if (res.ok) {
           const data = await res.json();
           if (data && data.reply) {
+            typingEl.remove();
             addMessage('bot', data.reply);
             return;
           }
@@ -302,8 +332,9 @@
     }
 
     setTimeout(function () {
+      typingEl.remove();
       addMessage('bot', localReply(clean));
-    }, 180);
+    }, 550);
   }
 
   fab.addEventListener('click', function () {
