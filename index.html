@@ -1270,7 +1270,12 @@
 	updateCalc();
 })();
 </script>
-<script src="https://rsil.tw/js/rsil-ai-concierge.js?v=20261229" defer></script>
+<script>
+window.RSIL_AI_CONFIG = {
+	workerUrl: "https://rsil-ai.ipostock.workers.dev"
+};
+</script>
+<script src="https://rsil.tw/js/rsil-ai-concierge.js?v=20261229b" defer></script>
 </body>
 
 </html>
