@@ -1,15 +1,105 @@
 {
-  "updated_at": "2026-12-29 08:26 (UTC+8)",
+  "updated_at": "2026-12-30 05:59 (UTC+8)",
   "count": 100,
   "items": [
+    {
+      "region": "美國",
+      "title": "AI 熱潮引爆用電需求 美國祭新審查法加速能源開發 - 商傳媒",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPRWhYRHVYemxJR3J5anF5WVRTZlRJR0NKdDdaOVd5Nl9CX1o4MDNkZ2xVLTFUQ3FmWnA5Y2lGeXpoWHZnOXBiVUh4RkRXQTdXLUNTR080djNkbXRzc0hURzJ3SXMtb0lWSGxiUnlxZnRHTUtZcGhPWDJJZTlyWUxIVmZ4X3M0MlZwY1lCNUxkQXF4N1VHYm1Fb2tiTkIyendEUlV0YVlmTnZTQ080ZHROclhwQXdDTFNab2JMc0dwNmNfRFg1UUN4WlZlam9HeGxhRXktckpZcUs5QzRFZmVCMFJ2RjVyc3hlVlBxeDdDTmxReW9kZlI4Ym8xTEVlMTZhSmk2VWJsYzRuYnl0VlpxV2p5X29fSEJNUHlUbE91YTJld0ZRZWt4dm9GTDlUSHNsbXFSNnRqTENqdzRUZlhVSkd1RlNtTEFmQVFDaGFTV005bjZrSElIZFFnbGhTZ3dVbkNmbU4zLWdkbGJSNjJ5U1RucFFpM2c?oc=5",
+      "date": "2026-12-30",
+      "timestamp": 1798577625,
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "棒球精神接軌綠能創新 吳誠文與台灣新創展開深度交流",
+      "source": "蕃新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxbG1BcV95Wmk4MWxZdUs4ZFhVYm9UU2VFS1c1TF8xOFE3d2pDR1c1ZG5zMmtxcXRuR3JVdHpnM292OWFRejdSbk1TTzd4eWFTcmc?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798548356,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "【新新聞】「看到太陽能三個字就怕了！」陳來助示警：全球爭搶鈣鈦礦，台灣恐失下一場能源革命",
+      "source": "新新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNWFhrRVlFNlp3MU44VjIzWmFLQmdycW9mU1dIVF9Da1A5LXVuaGpLMUZfMkR4QmdZejNCOXJSMWRFa3JUREMxdi1QQVZ1UQ?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798545601,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "PCB全面走強！「載板三雄」齊攻頂 華通、台燿、台光電大漲逾8%",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EaUVOa0t1enJJZVkyV1haTTI0amZJQkZ1dmJwa3BIeHFzQU5KRDZMTWs2XzdfZmZKZEFtb1dOOXRPWHJ4dTF6dEhjQQ?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798533720,
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "【12:45 即時新聞】台光電(2383)勁揚逾8% 高階CCL題材獲關注",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDBnblBVMVNQMjd6blgxbzlzOU5yOURabFlSRXdKV2ZCaHlzMmluNGg2UUp2QTB1di1fOGh5S08wbmZSUWoyU3N2VGFDQk9CWWlaYVR0NVNKdFFEcmFGRWl0M2NrZFZUNTR1S29nZ0w0eDFuTmN5dWtwRVRZUXFlTHJNX3N3WEFnRFluTzVB?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798519679,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "台光電、欣興股價漲停！南亞、華通…PCB概念股可以買？法人狂推這6檔，最新目標價曝光，它獲「強力買進」",
+      "source": "今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3Z3TGFjVU5pY2hHODVZQ0hzY0ZucU9oeW9uel9xOUZvc2FkZUdDSUhFTlRDZkhJVlhUc1k5dzVQRVZqQVQ5UXlURExfU1FYMmRkYmVIaFlqWXdtb2FDRDRpWE40SlAxZ2hFUEtFOEozM3FPOEF4clFXNzEzd1U4VA?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798516565,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "009828盤中大漲逾6%！ABF三雄與台光電齊漲停搶賺日廠轉單潮| 存股族愛ETF | 股市",
+      "source": "udn",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LMFhkZWxlSGl1M2JwYzdyOHU1dFN3eXAtOGVoa01zcExLeTlCVlFuNlVEem5DMnZXM2tZY1ZQZVNzb3A3SHFOODU1YUczczNfM3F3?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798514126,
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "南台灣晨報》高雄12名警官跨年前異動、台南光電弊案一審宣判 澎湖屏東慎防強風",
+      "source": "南部最大聲",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PaHdKNFJTZkd3ZS1tY3dTVmd2M3lycXdmNk5QZ2ctamVxTF9CQVZpN2Nmd1BaNGJSbkNzRzBMNGJPNExIYzNPWGQ0X3Y1RTNvODZodDd4a3JRUQ?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798511940,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "【10:08 即時新聞】倉和(6538)亮燈漲停，太陽能網版助攻AI電力題材",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDFoUmo2YUsySDBHMzlRM2hQMGhCOUlFRWhfN29fdWEtNlV3dDExUjN3TDY3T2tRVjltN0o5S0ZrTFpRdG5wYjVfS1pYRXdFWUF3REY4TjI3b29nZG5vbWpJMkh5bE9UOER4cTNEakhWMG1EeGVYS2lZQWs0MUtuTFV4OTZYLWR0blFmOVBB?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798510126,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "PCB滿江紅！「這檔」直衝漲停攜台光電、景碩飆8% 德宏、華通、南電也大漲7%",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQWwxNWxMQVFKSENVb3R6VUhEbEJYUHRLdUh3aTdwY3NTYS1lRHhEVWFTcUQzNWl0TjRGSDVjeHpXWE41b2R6azhWNlZCMkFPdVM2cjRRRlRhNlg2UlktTEV6aWF1cUlYR1A0S1pJMVN3RnhyTFF4NzRnY3JXQmhoQUx3T0lyZWozS2Vndnp6TUxNVkZVbXlFdEQ5S0ZqazdXamhtcC0wZmxnR28tOTMzVnZtZkpzQzZsRjhKOHliZDZRdGpHenQ1V1RlUGpVUWtWWENvbTF3Wk1zMEU5WS1EVW5sX1JJY0lMdlMyOFlpcDlMYy1yck90N3BKb1JHd3dlNVBWSEpXUk5maXRuOTRwbmFIbkZ4YWw0dVJYb0VzV3cwVllrNGlCQ2RTTVBld1RGaWVPVGVSS09vVEJuVHc?oc=5",
+      "date": "2026-12-29",
+      "timestamp": 1798509064,
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
     {
       "region": "台灣",
       "title": "大葉電機系研發智慧矩陣金屬定位系統 奪2026 TEGA電動綠能專題競賽第一名 | 台灣好新聞",
       "source": "LINE TODAY",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41amlGa3U4WUtBRVA1Z0t5UzVnakkweFE4SGJCQ2swbWZsQXFaMUFzb0xYNi1uSV9zUHlGVERKU3FDT05hWlZ4RGhHOXIxWXlFYWVEUHhB?oc=5",
       "date": "2026-12-29",
-      "timestamp": 1798501353,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "timestamp": 1798502620,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
@@ -18,7 +108,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvSnlKaTlpd0Etc1dFS3lDeHhHamt4QUtoOF9fOGFXRGczTzZ5M0JuN1hBaHNmUmkwcktQVjdmMWNzbHVDdWdyS0YyajZxVHdDam55N0xkSFhYcnNTVWJwRVgxQ3lkSGl6VlE?oc=5",
       "date": "2026-12-29",
       "timestamp": 1798493986,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
@@ -27,7 +117,16 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aY3VodVk4bEMzd0RDdGpqdkdZRGU2V2JManROV2xFMjBZUmtDQk9iSmVmZzh2SDBSLTUxQmdNZm5OcTRzVGphTG44LWthRmc?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798464369,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "經部拚矽光子2031成兆元產業 20家供應鏈名單完整公開",
+      "source": "自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCT2RZbnpYcWFqR2ZvWWNpRjZjUlV2bnJxYXFub0hLUEFXczZjck9vTEF0cWRkSU5rVEhsWG91OVlLaFVVelhZc1pCMmo1dzAxYmdqMnRKWldaVGtXUzVj0gFkQVVfeXFMTk9UVmMyVkJQMVA4R1ZaWkxfUDFkZFROMF9iS3I1TEpZa3NFZnJkZ0FnSFhPczRqcXhUZTBBZHZfNGItZGR0Nml0bVl5VzNJcHpxLWtncUk0WkxocFNCOHYxQWhMSQ?oc=5",
+      "date": "2026-12-28",
+      "timestamp": 1798456568,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
@@ -36,7 +135,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NSW85dVNTWGoxeGlVRjBpWGJ4cC1Ram5YcjZXWHZzbnBCZmhCeV9DemUwNG5pdkV6THpSRzhFcTVfZ29xQk4zTl82ZGFITW5IeE5SVlBJZjBJUWgwSGtLWkRMaUlsMk1FNGc?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798450470,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
@@ -45,7 +144,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aXzFBNHhpQUM2TER1eGdRclZ1X0xFQm5WdzFVQnkyMmx3dzRiazl5OTZpWUNSMk9KOTRNRkRhOFVDbHFtSjVITEJLRnBBM1BjRE9wQktaaXFZdVJmSWpvZzF3?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798449669,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "台灣",
@@ -54,7 +153,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBURmNYWXpPOXM2WXZIV0hLN3hVWVFYNjZnbWdyeW1kWGs3b3FRVEw5WjFFMjYzVVlral9pUUlnWkE0NzdLczFSQ0xvTkVnZXlf0gFWQVVfeXFMTl9yYkNUdVBIcF8wdUlGc0RXV3VEcGs2aHVwOEVOS2U3NDRwWXViMTA3VTdUUHp2Q3hnNDlHWXc2c3h6eUJaT3NGcHRIcjlSR1UwXzF1aHc?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798448474,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
@@ -63,16 +162,16 @@
       "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOdEgxWDZVLU9RZG9ldk9sOGxSUEhDNVhXLXdGTWpqZldXYXVaSVprbzFJczJBQU1ocWtHdFRwMW0tb0NfTWtKX1RfTTVtTVA2VkVRLUJMU1kzODJtWElRdXZLRDhWc25BY3lsNTZ3cTRxeTNscmc1THUxRnJtZnRvdnNMQU9QRkVrMnRBQzBXQVZLQnpHRWU0YS1WU2Z1NWZuMDItUmtGb0NzM29mYzlRbzM2NnZVc21yLVZnc3FSUFZIMy02cU5SSFM2LUl2OEQzNTJReVAwS0hQZWtick5xUjhyc2tHQ0daSDZjeXV6ZFh3ZW1nQ2E2bUg3aHNRbE1EeTdKTFQ5b1ZwM1VCRG1VUW9YTkhpY3dLZldYLTVKZzJLSmttYU5pUjVlUS1WRlVyd2VYZEczTGV1WFZPV2NUand0dFRidGZjVFlra3hhUFRQNEV5NlM5cS1PTFMyT3c2SzUzUHZqNUJXcXNjYl9NRnZ5Z2xwbmhZYndVdWxDU21rTS1yNV9wQTVvTUxzRWk4N3BVb0ZTT1lpS010QkxidDRsTnB0Y2lIcDI1NUl4eFdER1pIamJIX3BXRFJQZGR2Q3c2bzNldDFDZXFrYXBES25XakxzVHF1WW5DcGFuYUctUEdKMl8xT0dIa3NNbERHM1l0eEtWMy1ZX24tbHZlR1FXV28wS3JTaUJHSGVFMlo5eDNlRmczNm9scEY2bTJQOTV3Q3U0R051M1N1YVJQRXcwemZ5S0RHVGVtNDMyMGlrZVVLY05kZ0o0bHVnMTRVVEE?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798447818,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
       "title": "台南三井Outlet、日本永旺都在商場蓋光電！鈣鈦礦太陽能成本更高，永旺為何仍投入？",
-      "source": "ESG永續台灣",
+      "source": "今周刊",
       "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOcE9uZzg1RjFGR1N4d3J3OUlFR2M5WkdiVWxGc3JqRUd6OUNsaW43R2h5UHF0VzJoMGhZOW04YnpQNlR4WDNFNkJEZHBjVTE2Q1pzOGIxSkppV2NuQ09qaklNYmhVY0g0ZlZZd3RSM3Z2VHNoMGh1MmZiQks4TXhmMUJ2V3l1R2JsN3AzTnk1M01JR0RNM09jemJqcHhCRmdYX0ZaZGNVZVl4VC1qZzZsaUFDSW41LWFPTC13akRaMUtQUzlrRnZLeVVWUFM2b1FpVjVmdGw3bUwwbFdpZnJXQk05U1RfQUJWdnlUYVNKbWxYTDJDeEJmQ2UzbjExcnNDaDJ3TUUyeS05VEZMWVNIOTN6Z0FNNWhHeXl0SGNtSHU3UHI4dTZtb01xWU5XcHkxeG5SZjBTLS01UWtDRndWUlEwVVNFZS1KNDFjUXVNNkM5NjhEdHY4LWRGei1oVzN6NWlmT3YwSTd4d0tJbkdNdGN0eDVBa0JXeUZKQUlrR0p5NUxJNVEydzd2QmJMdWtSazhPTjY2LV9aWnh3WG9FT1ByRWl6ZS1SVm4wYXB5Z19Zd2JxbW81a09wVGVtR25xY2Z2ZDdaR3ZSQWxOMWRZUFp4SDFMMmN2TlM5bC01dkRQQmY2QVVUcHdXZXltMVpZdmNrT3BYTTdKWEttRU1aZ3JpQjZZdmh2T0hjWWFzSkdHWndPRThTQkQxTTNoSmFObzFDcDY2azJzdmh4UHZFMHN5YVBpa1ly?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798444831,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "台灣",
@@ -81,6 +180,15 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSTlDLXdvblNhYjN2QTZWbkF2TU1nbkhnS21YOG44b1Q0S0pTZGRNOGR5ZkJ3elE0aUwwN2NVUVdkbVMxT2lWRm92dV9HNGJkOFlieW9xSXU0WDJEcDVmMWZ1NV9mQWFRVU90NkRoZjZXVHo4emU1M1o4bE11RGZEbnZVcGVDczk0bnFCdEZhVWt0UQ?oc=5",
       "date": "2026-12-28",
       "timestamp": 1798441173,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "矽光子拼兆元商機！經濟部拉20家企業站台　供應鏈名單曝光",
+      "source": "ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuMDM1d0lKQmZyT2cycE0temZaZjZETDMxc3k2X3piWEJjMUQ5eW9QVFZlWHFnamlDdzVaNmEtcEdoaUxJbTNYUGhOTzFMU1ZlNkHSAVBBVV95cUxNdWFFWUZkUGdXMnZqREVEVlFoRTJDN2h0N1hMZmtsRmxEaHJWV1NfX0xZQVY0Mmw4ZmpSWnlZdV90ZzlhR1Q0a1lSeEpDQ3JFdw?oc=5",
+      "date": "2026-12-28",
+      "timestamp": 1798440660,
       "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
@@ -111,31 +219,13 @@
       "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
-      "region": "台灣",
-      "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQVprYUpMblY0Q1EtSUtGd3lMeEgwaThvMHpXS3J1RUx0dkxhblFNWGlqVm5VbDR5NDB1SW1WRENLZUZXSnNEOUlDTHhiOXhLOHp2bWRzT3gtYVBqaFFIYnlKSEpxN01IMk0tVUk1dWFUb3gzLW5ra2ZzcU5GYnJXYTZ4NDdNQkdiNXJNVmdhWVZDbG5DYnI1QVNWa3hlSnYwTjlvQTFaUndrTVJYNW5uYWZ1Vi1MOUFvcnRsQ1lmdHBsYkFwc0ZJam1mX0VoUDJWMXpZc09VZmZNWWt6RTVzZkdJamRIM2VMVGFpcnVydExHcFBCbXc5cUE2b1JCLUVEMm5zZHJpN2xWZjJJWTdYblkzNXdjb28wMU80R0x1dTZPbWFBamNudF83Nm9INjNkMmVKR2p0aDRKbHcwZndlTFNpYWtENHVjUzN5SWd2S01sV3NOdDBpVlpQTHQwU2VxV2U2eHNpbjJKdVU?oc=5",
-      "date": "2026-12-26",
-      "timestamp": 1798272420,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "PCB族群反攻！楠梓電漲停領軍、欣興台光電強勢回神",
-      "source": "聚財網",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZN01XWExrdG45TmNTS0kyU0pMeWZEaHZTVExCYTdBTUV1NTN1bTZDWTJzbHViNFZxclhXWTlCM3ZtOGd3ZnVwa1MzOXg?oc=5",
-      "date": "2026-12-26",
-      "timestamp": 1798258530,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
-    },
-    {
-      "region": "美國",
+      "region": "加拿大",
       "title": "全球再生能源發電量首度超越燃煤 巴西綠能占比87%居G20之冠",
       "source": "PChome Online 新聞",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWk1kMjlQbTVfSFh6clVLR2NRYWhyZ2hDdGZvVzNwUWNadTNKdjRxN0x2MmpURVZRRHBWUW5uU3lENm9wcWh2eXNsOXNRUTBTcUE5cmVwNDRPQkpSaGU5TlRPSkx3a3FGVkVheGlSb282d1dxNUV6M3VfVFhzQUlnRm5tMTcybFFzb1lKeQ?oc=5",
       "date": "2026-12-26",
       "timestamp": 1798226167,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -144,7 +234,7 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSi1kanEzRC04ci14cmhfMDNCUGttTk1wQU1ucDlJTEJTd2V5dmgwbE00M2hUZlA5cXRncDE2TUh2bVdCMlB1T0tvNmZtVEVTbThtVFFROUU4VHJUSXdmVkxaTU1xX05xODdScV9YNVV0V3UyU1BYdERtSW5WbngySXBTVzRyM2tqcm00Nw?oc=5",
       "date": "2026-12-26",
       "timestamp": 1798215878,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
@@ -153,16 +243,16 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11VG1WWnoxeTFadmVXV3E3dHBoZlFqVk9Bb3RfWWtUYWNLbFNoN2xqTjR4dFlUZW5yOUJ3N3ZuVVJYWi1qLWJZYW9OaVdOd0k?oc=5",
       "date": "2026-12-24",
       "timestamp": 1798108740,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
-      "title": "美國太陽能製造商出貨兩款高在地化模組 自製率最高達 12% - 財經新聞",
+      "title": "美國太陽能製造商出貨兩款高在地化模組 自製率最高達",
       "source": "PChome Online 新聞",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHllZDY0U3RJS1hvdmR2TWh2eU1SRzdLcU9kdDlkbU1wT0RFVWNwOVJ4anpSeTdpUXZHVkxSTU82YkZmLVhZSnRRSFZKLTB1amxaMVR6UE9iZ0pPcUlUalprWjhrT3N3RUhpOThKeDBLM2NSRkF3VmJuNDd0SjdfT2xFVVJaV2VPeWlkaQ?oc=5",
       "date": "2026-12-24",
       "timestamp": 1798094821,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -171,7 +261,7 @@
       "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOeUtuVVJvVndKcjVmVFdwckR1M0NhV2NibXBqRXRpTkdBYVYxVTVYVDBCZWxaa2t3WjVxUFRHN0VLdE5JNDUyOWN1ajdUc3ZvNXhBWjk0cks1N2REc0FMaXE0Tkh6NkFLMmg1eHdyS3NTVDdJWUZMaVc1UHdOeWx6eEJfdFFNd3h3TXlTa1J6OEVLY2RnUDZmcUZKWmVLY2FBeWtxYlV1U09YWDc3WkY3WVczN2NjOFowZ0UyUnpuWGFiVUdVaGx2MEpYUGRBbE1Wc3FCaTIxRTJQdEhRbHY2RXdFRTBwZF9pTDJQVEVBM2dLQ2R4VFROelNTTDNhY1BuVXNHX1lnWlYtVUVBNm1kQkk4dWNfTV9uWklTUTR5TjFvOHUwVDFKWktUai1GWEJDUjBCSlNONGQ4SUN5ejk2MlROMjdzQ1hSamhnT01LemNSemhGSkMzNkotbEtBeV9fY2ZhUERWN1VtVl9hNjhSd3dNUnVqY210UDR5QVdrZmlzUlV5TFlCWEpxNmFKN1RxMi1SZG4xQ0l5MjJfbmg4?oc=5",
       "date": "2026-12-24",
       "timestamp": 1798094821,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -180,7 +270,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wV1V5dEJtcTBnMG8wUHdVNENXSndDamNwdUZkYjdKODJMNHA4MFZDeTl2TTNabTdBS0l0cXNqTS0zcFN2blN6cktWdVhkZHNxck5FcWgxMzBIdFhFTGNmZDdTblM?oc=5",
       "date": "2026-12-24",
       "timestamp": 1798050863,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
@@ -189,7 +279,7 @@
       "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxOeHVHY3dxb2gtbG1IeDhHOXk2NEM4eUs3OTdkd2tYZ2lTYWVjMUU1aHVYV25tSzh0ZTUxMWY1Q1FWNW5uMXZwdUg1aXB5MkstQzNsZVc0SzJWMUpxX05qQ0RhNThFQlhPSy1GTXh0YnNYMnNEWVhGMmM2Z0x3N21vOFkxQWR5UTUwUURSdUZyMk9Zb0YyUC03MnFlMGVIV3pQWjBHbnlWbHRuT0RPY2hacVFLRUo3VFdMVEF0WF9NYzJPU25kSk1jX3JYZHhhc3cxVWs5bThzUks4QmdoaTA5WGh6Z1I3M25nZXBZQjRnbmptNjhlaFlhVGQ2RUU2d3dUdVR5QkE3cUF3X1dJOGdRb1UzajdCV3JkR2k3MHBMZElPU1Y4a0x4b2Q4T2ZHYnFSLWZDWURIbjVvaVJzUHhqX2l0YVpmN2xwcjQwMGR1N3J1b3Zxa2ZuVllGMjllQWYxRGZyZF92eUdSQnVwMG5ZcDEwc1NzSVlpVV9ydG9vckVUMnpEX0djVHRhZFdIX29NVC1STw?oc=5",
       "date": "2026-12-23",
       "timestamp": 1798024024,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -198,16 +288,16 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PdHF5cGZvWXh4UTRfSjAzc2IwN2VCZGJfVnNsOW8xSHRDRFBGSFk0LS10QUp1aHNvZkFDakNJRXg5S1JablFtVlVFOUZlRWc?oc=5",
       "date": "2026-12-23",
       "timestamp": 1798024024,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
       "title": "南投綠能學子揚威亞洲！KidWind亞洲聯賽豪取９獎 埔里國中摘金征戰美國世界賽",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQNnFJRkM4dERoQ2NldnZ0R1JONmh0dUREVk5tUDJISWdidFN6a3UwTFV2dG05cjVFUmFCVGlEMzQ0VkdwUGxJNTNoSFJOT3Y3MzhZa2FYZnJfTy1VbVd3cTdnazFrSWZfX1ZTUDhpMjBTd2lCZk52dEVJUGctNEhGaVduWG9jYWh1eGlGTkR4d0tmOUdMNHFZTnV0cEVDc2NUQUNlaG9OYU9jUVYxNzNacmQ5WEJSX1l3WVVPWkFQdW1XRFpBRFNTYm4zblZ1NG8wQS1oZ3k4TzkwamdoSUs1WUUxS0JZdVppUGFUMG90eHpkQWktZXdGN1hjcGJIelRqeDFxekQzWG5ONHlJQnJIbTIxMVI4T0NIM255TVZZVFFzX0tRMUkyV3dibDZoMDFkU195bGlYYmlqeEZkWFZZMW1LVjJsVndFb2ZTRGdVX0ZCdmY3aFZKcEltTHlteU9XMUlXYXBlZ2lQdldpUTM2cmI2SUU2N1VDVERvTXBZNVJrNWUxeVA1MXF2a1RYVnBNNWhScWJianE3NVFBMEdsbWtNTmxGanN5bXRuSjRrY0ZXYzR3bjhZSHFqNl9aQWpiMjRFcGF3RWk?oc=5",
+      "source": "台灣好報",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rdDZBMWlZcS1zY0xjTjVkTGNpd2ItdnZPNjJyeWZZRjFEZDVMQkhVd21VTHJTNExPVW5lc2szNTk2SDBfQ2FhWWJUR29BLTZTVnVv?oc=5",
       "date": "2026-12-23",
-      "timestamp": 1798009954,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "timestamp": 1798007656,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
@@ -216,7 +306,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWJyQWduUnhkRDhVZHBGWGhuekhmZDAyYVVlaGZHRWNLN2t5QVI4WkdrWm1VNVpicVdzVjNRRi1ZZkFta0hUU0FYaHpiOXp0RklOYjR3SG5INk85S3FpYmxyTGhhbU80SDJwa2ZUdktIZ3B1azZQWks4OXE3Q2M2TQ?oc=5",
       "date": "2026-12-23",
       "timestamp": 1797993180,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -225,7 +315,16 @@
       "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNWUkxMFhuUFA0ZVpsb3FVYnhNOGwxSWlxWEN6MXg4U3kzSHhGempTb3hfVERDRGRCWFFUakRFRU9MRXBsSlZ5cUdQaWlFZ09UTlRhOGd1QkM3S0ZacmhqV3NkNWxlOXNuSUg4TW1mMGtoMzN4Y1lsU1ZjNlpVams0U2psQ1BFV082aXVTWFBNNEtYMG82UVVYcTRDWFEweVZsNTJMaDhiVU1iSXFwaVZJSUZSODFkMGhsckx1UGdBWUxXdWlLb1htd3lpSl9mYUE1eXVhNnVxMmpzU0JjRS1uWlM5X1I4cnJSUmdCQXp5SUpwX2VlS1h3dHRyMmhUMml5Z0p3MTJnd1NHdmRPenRla2p6SXQ5ajBMVW81eWwxUW5DakpLbzF2cUZILVVla3YyZlliUTVhQkVGQklzS3BCVW45a0dPQ0tiQVR4OEdDVlUtZw?oc=5",
       "date": "2026-12-23",
       "timestamp": 1797958899,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "美國",
+      "title": "美國太陽能缺工逾5萬人 履帶機器人搶進案場代工 - 商傳媒",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOZGJpejhEQmZKbnRYd1BvU0VjQXlSR2t5WkhDc1N1cGctQXkzMVpQdVRBdUcyVGFMLWxKOUVhaGViTTV0ckZLQUxlTThQOUl1LXc2ZU85Zmt5UDAyZTFWUWljcTVUWm52NmJadlBjWEFMaXZ6ZlhzaXZWTVhVbjFLVXk1TGV6c2FfRVp4LWhldTJUWUVIN2c1Q2dUeFdiMU5MbHM1VEJUeU5FNkczZzZEZ2tlVGZGOUdXdUJuMEpnUE9qWVBqQjJ4OWNmbzdRY2dUanF6VjRaaW1hRE5rTUNheXFrb0htM0VVQ3JlOEtsOFllZDdUaFlNaklxSEJaRmIzS0ZNU2xEM3YxY0FJQ2hOMU1aTXlxV19WVDIzQWYwdWtITU1tTmZjek5xWkotVVdQYzZ6eXBRSmdNTllfdkpoU1ZOTmpDazFNVnFKZVRHeXE5cUVqd05Tcm0xMjlkZVE2RUtTVA?oc=5",
+      "date": "2026-12-23",
+      "timestamp": 1797958481,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -234,7 +333,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOUIyTXhLcGlhUUdkZE5WWTRrRU1ua0lVdHh4TWtVc2d1ZkZxc2RnVVFvWGMwWVV5UFd6bWUzbG9zU05NdW9SRTJHLWZNRnNEazB3NmFVSUpsdThhSFNtMGhZQ05IM0Y0ZXNpU3RxVkpOY09RcDVaVlNSQV9vbzMyXzlNSkZ6MmpsbkRN?oc=5",
       "date": "2026-12-22",
       "timestamp": 1797935857,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -243,7 +342,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbk9FSTl1ZU5wOGVLREZNSXNFT3J2NExwckVoYkhsT09ELXd5anFjOEFPejlneG9Td1B2WUZ1Sy1wMlhiVDVRdFlLbmJYeGJOa3NSTHI5NDVvR1hzMjhzTGNmNHZINFM5NkRZZUJKYy1vaUlIY3Y2cFFMQlQwVmw1QkZZS01yTVNZUHZWR1N4NkJiQQ?oc=5",
       "date": "2026-12-22",
       "timestamp": 1797898080,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -252,7 +351,7 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOZWlYN3hpdnpudHhhblV5Q2ZKM042TlhmRjlTcGI0V0xUdFU5T0dYdTFSaHZsaDRpckY0czFPZnh3LTNGY0tpN1A0QUF4QkZfemJBTkRoWVRmQ180T2JtS0JOTjBoV0lweDZmUThUaGhZOS12T0UwSkNuX2N4WGpWNU9hem9uUHltb0tQTW9tWTA1bUpOUHdQRnowR1JNZ0Ftb05Bc04xTTJOWWtjQnZHYkRZR095MHZDaGwyV0pyRzVRSFdib0dycnQxUnhORW0wNHEzQ1pSTGlCZC1QdTJYNEZ5V253OEU5aVBJcWJJOXI4WXFOclpjNjlrcDdKODd5R1Z6SU15eU1UQUdQUEJPZlJyT0NjSmRTcmozaWd2Z1FlQ2JlLU9tcHd4WUFJRWgyQTZIRC1jQXlsTng2WVhOeXZ4a1ZxSmpyUWZUODR1WFZySXAtc093aXdkdmxfZnZMU1N2NkFCcDY1RU9jUGRsdl9DbmVFOENVRkJHNDZoY2hFTl80T0lNeWs0cEFOdWY5djVMd09acFNkSjgwXzVtUw?oc=5",
       "date": "2026-12-21",
       "timestamp": 1797843829,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
@@ -261,16 +360,7 @@
       "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOQTMzWlVUYWlhdW9VZTNUTGlSLUpMWFc4WnAySmZUS0oxR1YyankxUG5aU0lCY3ZSMnlKLTZmY3diVDBRMDJQb3o1UjA2OVNBQTFwSmpWVGUzVjZNMXVUdFEtMmxpUUI0T0I5bVFhcDhST1RZZ3lJTDFBNlFJMFNrdGNmamw2VTFwem9tNjR3WFI5YVVwTHBOYzhERllGUTVaakdIZ05mQzJGMDQteHZMMWxzV3RCT1JjZS0teW4yYzk4aUstc3BLM2tOQU51cldBZ3puNG1kLTFKMnVWUFNIaVlTRTlIeUIySmYtMG5XZ1h1VHR4NnJ4emNUaXBJU1o1UVFvMGFyN1FPR19aN0xLWGtrbldOWGhBSnpUSFlNZm9OZVZaZnhLNVpjT2NtX3lZMms2STRKdUJ2YnEzc3RPYnFwWEZ4Ni1qeWZHaUpmR2swZ0dKZjJnM2FYdjlkc1J0bkl4SGhkMDFYS2pBbFd2Qjh2LWMyZw?oc=5",
       "date": "2026-12-19",
       "timestamp": 1797667200,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
-    },
-    {
-      "region": "美國",
-      "title": "美國首批大型離岸風電完工 總裝置容量推升近九倍 - 商傳媒",
-      "source": "商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQV25vbi1OM0VjVEtDNmpNVDQ4eURvdDlkUk80NUthSktsQVQydGdBTmhFY05PTjlHdTctbG9hMnhYQ0hUOVhFdk5paUxhLW9uMUlhTW9zZ05OM0RhUEx1MHRidkI5TUdPdktMYi1nSksxc19pclFHSUNraXE4bG83YzRjUWM5MzBqQlh0NXhWdDVNb2VSWk16dF9mVk9WbnpaZUI0R2p3WW5kQnBYaXRRR3RLbDlOMTNYdjlBUGtjWl9EQVBVdXZsdVFpMXpzODZLSFhST0hnZWg1YjhaSG9FazRDcmtiYTRZQm03Mnp6X2dyOTJfZHg4VHUyOGNYOG8tZkFSZVl1VXk0Qk90VTlWUzlMSndmeXBubVVRazV1TXBrNnRHdDV2R1VjWm81UF9UcU9Da2hTY0VKVDhzT252U2dSQUREVGVhbW4tX29JS2hRNU8yUG8zRWRXVDl2OVFlZXZTbm9yN1owWUJvRkx0SFZTZnRwSEFLTElmMQ?oc=5",
-      "date": "2026-12-19",
-      "timestamp": 1797623101,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "台灣",
@@ -279,7 +369,16 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQnRQMkZJUUkxV2tqeU1haklWUGU0NWJBOE1BdTR1cllsQzFrdzRwNTJvdWswdnp1djBENjhMUU9rakJVWkZKUk5yY01vQUtIUllOMVdRSU5Sdw?oc=5",
       "date": "2026-12-18",
       "timestamp": 1797589227,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "美國",
+      "title": "美國首批大型離岸風電完工 總裝置容量推升近九倍 - 商傳媒",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQV25vbi1OM0VjVEtDNmpNVDQ4eURvdDlkUk80NUthSktsQVQydGdBTmhFY05PTjlHdTctbG9hMnhYQ0hUOVhFdk5paUxhLW9uMUlhTW9zZ05OM0RhUEx1MHRidkI5TUdPdktMYi1nSksxc19pclFHSUNraXE4bG83YzRjUWM5MzBqQlh0NXhWdDVNb2VSWk16dF9mVk9WbnpaZUI0R2p3WW5kQnBYaXRRR3RLbDlOMTNYdjlBUGtjWl9EQVBVdXZsdVFpMXpzODZLSFhST0hnZWg1YjhaSG9FazRDcmtiYTRZQm03Mnp6X2dyOTJfZHg4VHUyOGNYOG8tZkFSZVl1VXk0Qk90VTlWUzlMSndmeXBubVVRazV1TXBrNnRHdDV2R1VjWm81UF9UcU9Da2hTY0VKVDhzT252U2dSQUREVGVhbW4tX29JS2hRNU8yUG8zRWRXVDl2OVFlZXZTbm9yN1owWUJvRkx0SFZTZnRwSEFLTElmMQ?oc=5",
+      "date": "2026-12-18",
+      "timestamp": 1797580800,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
@@ -288,7 +387,7 @@
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYm9vQVNaVEhwQTRBaGpyVHU2UGR1ejRsbkZOSGxsNXBPZFowMnlsemYwX25OczFVR3hDX0U5Nl94bnpabTBBV0x5UW91clhKZE9fVXlDT3lSc1d4VmpPZWVES0U3c2FYVFE2ZFlqaGQzQVhRNVV4RzRoR3Qwb0V0cW4tTl9ScFZwUVRmM2I2dTVtV1ZhbG5TV2xieUhhVG5VeGtUYkVfYlNoZ0t0ZWsybi02V1dHNmwyQVc2YUt5MTFUZ2xGSFBmSkxSZkJWRk9MYkd1ZVoyM0Vac0FpalVDU1YtVWg?oc=5",
       "date": "2026-12-17",
       "timestamp": 1797508625,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -297,7 +396,7 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZFkwcFZpWmNZa3V6UVFaMkstN3pOQWNQTVdRWHF2b1BKa3d5NXFDZDNkaGtGaXJFZ3FlaXg2VGRDNktMUXRMMkJFV1lMOVB1YnJuV1RtNzJ3MWNPME1RTk1LWXFEZkltaGY0TW9DdkNkVkhLNTNBUGlGeGg0TUs3TzV3?oc=5",
       "date": "2026-12-17",
       "timestamp": 1797494400,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -306,7 +405,7 @@
       "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQZmRia01ocW9UZkozQWpvbnRZaEJ3SF9TeFNfM1dadXdsZmRhdVdRNHMzeDR5eUVDQ21qZVVKem1MaG9LcmlqamdjeE16Nmk5ZXluVmFfVDFlazZMekRsbTN3OUc3WXJxXzRkVVhNcE12VFFkNEJrUzd6WHNpYXM1TXA3RV8zVzVEN0hCTkJKXzdhZXJZR3IzUlJjVzRwYXJKT1VmaUVueDdtczhQZjF6OVJjaEdUeHJUeFpRWHhKYVhuS2J3YlM1RjVfTXFabER2NExoS1c4MWNCb3R3b0xNa2ZTakRmTDkwOHkyUUdGOUJJYk8zN3VVcUZhVXgzT3RTNml0eDFpTUhjckFzLUJDdTFZZG5jT1pKZm9JZkR4T2p4MXdLNWdoaURVSU5falFUaF93WDFhYXZ1bERxNWJMZEo4MmVrdzR5ZU1DMG5iUTdnTElOVnhCdHJXSkxQdw?oc=5",
       "date": "2026-12-17",
       "timestamp": 1797494400,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
@@ -315,7 +414,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPQWVFZWlvZzZocGl4LUlNTV9oZUs2SGJSamdKS19rMDR6cVhQekUwTDBQZTJmRGJQZkVVTGVLWk9PWTNBOFRTZXVWcWhKa09TVDVXVlpycFBwWW9lbkQwSXJzOVFYdmEydkE4WF9nRTJ4cTZoNTFMT2dMSEEyWlZFZF9HLXVuNmo5VzJzdEJ3cGNPd0hod3JqUU5QNk5UeWhoX1ZVdDZzaW5LVl9xUG55NXotbmRPRHYzM3dkOFMtUzhXdTQtdjFGelhXNFJudWRLQ2NZRjZnT0dJeVl0NmNicWktYWlzUW9oUkhOWXNSWFlNbmlyNEpoeThXd3h6YkpRUmV0eHNJMG90TzlJbmVIN2FldnpLM1pyVmpQZnRGbnFKY19BM19oeFVPVjNubFYyZjdOd01tc1o4Q0xOTlVaNg?oc=5",
       "date": "2026-12-17",
       "timestamp": 1797494400,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
@@ -324,7 +423,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rR1FzSFU2dlpabk1nT0lfSnpVMWN0TDJja3RSQTFQS1l6blFuQ2oxaG5fT3JDbGJoOGVwRWRPcUdlb2RGSzlBTHhwNWdRbGVXVlRXNXk2c2wwb3M?oc=5",
       "date": "2026-12-17",
       "timestamp": 1797490800,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -333,6 +432,15 @@
       "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1PLUFhMXBYYjJQRUxDM1hXOTRrUmpwbUdTUlZwY1dRekZsbjZXcFIzY0Y2YUc3MTRPYlE?oc=5",
       "date": "2026-12-16",
       "timestamp": 1797369418,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+    },
+    {
+      "region": "美國",
+      "title": "美國核武現代化估砸2兆美元 專家倡議轉向綠能製造 - 商傳媒",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPdld6c3FDQ1JXUWE2LUg4VE55ZlVvSlUyYjBtNFMtREVlaEF5eGp1S05kRVRkcThickl6TkdfVUowZ0tsRXFsdGh3dkI3QzRYRG9wcUNRVVhOdF90VmM1RGJSZjhaZG5jbGpJZjdmYlRqZmRRb0xTd1M5emFCelJJRjhJb2xFZlZ6WjFHQ2VuZ1hCMXdaWFhMMDdRZkx4bjMyeWlsZU1oZWxSeGcxWnFPYjJBWS1mVmgwd2ZvaTNZR2NPZkZiZWhHV1RoN3Q0SkJVU3laaU5PNUNYSkdxRUZpTk5ya2t0RFB2MHNUVERZR3Q5YWJZR3RvU2ZUTjdCbmFhc251dFhvQUh0Y25pc3VYUDVFdnpIa2tkS1BGOWZHeDRCeEY4YmFQWHZNc29jZ3JKYURGZTNEX0sxbjY5VnNxOS1ibmVYWHR3dUN2WTRMbFVtYXBCYVJUcl9VWE9fbEtpMG1ldUNya3ItbC0xV2NrNUhSZmFZSGRpa3MyMXhR?oc=5",
+      "date": "2026-12-15",
+      "timestamp": 1797321600,
       "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
@@ -354,31 +462,22 @@
       "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
-      "region": "美國",
-      "title": "大亞電纜布局美國市場 看明年本業穩健、投資須審慎",
-      "source": "自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPMUd3YmtQS2dSSU5PZnlCVXRrb3BZNTF6b2JmWWl6OG1lT25nQlh6eXE4ZW52Z3lkeVdTcG1ybndjZ3FiRVdfaW5KV0p0SW9hd29qQlNuYl9DMXVwcUVF0gFkQVVfeXFMTUp2VUFxNFo3YlpKV3lNUTJIM3lnMVpwcjNfUXdNOFZUdmFPT3VmVHdNMjFSdVhxdXhwSEJPaVcwcmt3RmJUeTc5ampoVDI1eWg1ajN6M1o2MTR3bFpVVl94ZmtNZQ?oc=5",
-      "date": "2026-12-14",
-      "timestamp": 1797235200,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
       "region": "加拿大",
       "title": "加拿大綠能新創掀出走潮 大舉轉進德州搶攻龐大能源市場",
       "source": "PChome Online 新聞",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRS1fN3lJYXVWR2lRNHZQd185NmxiZHZ2YUIzdXFYUzJ5ZnFseFNMbFdHb3NzdldhUGlGMlp0YlhncVQ5SG1MVUxTYmxISnMxNTd0X291LXZDVmFRV1N0QUlIbXM2VUNHUjVjWGtDRDVaaUw4REhKMG5lc0dETW9KUW9nc1JRaXhyTWZxLQ?oc=5",
       "date": "2026-12-13",
       "timestamp": 1797148800,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "美國",
       "title": "紐時賞析／川普簽新法 反開啟綠能活路？",
-      "source": "UDN",
+      "source": "udn",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUYnNxaVJVTEgtVGxzVzlOc2pmcTYxaXY4bTdNSUJFWUNuZjZWSWpYUERiNE5YME9JMXpWLTFOSUd0WC1CM0p6NmdoM0pmOTF2?oc=5",
       "date": "2026-12-12",
       "timestamp": 1797062400,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -387,16 +486,7 @@
       "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQblQ3VmhtV05IUXZYYlZ5Y0FsZHA2NjNoOHFfVnhVRVNIWFdiZkhyQ0F2VURnR0RjcVhvZFVIcHkxU0QwN2daTUtJVnZRQ3Y0VVRHVGxmakQtQnNvTlNONVJVWVBTZTM4WS1mS0hwV25KMlYxZFZLX1FsQVYwelFJRVRVallESTgtSi1TWFBiQWEwUF80V0I5aVVRLTlSZ2VUOHZzcnBLU2R5dVg3djgyWXVnMXo5TWlwVWduQ1ByLXZFV09TTG1SSTZGTTJzOWpfdnB6RUt2Ul9pNHpkc1JMLTlEYWkxeUwyZDdpeW1JODF1XzF2T0FXSmFSX1h1ZmtGY2RSOTNza0VUMm5KTUQ2cjJEX1E4Y29SdlVIdDZvZExwdl85SF9WOFRKWURHWjl0Tl9VYUFoWjVCNXlhcE1jQ2hZMUxyLVEzbmNOUWZhd3BpcFBibV9Iei1fUmZzRDg0M0hHeXFPZlpVR1F2eld4cUJURmtpb296WEwxS2o2NDRMbHdjWGUtbTBrLVZkT2psMnFXbGIwZHpWS2RTYXpJSUZjOTZZSXJVaExQWQ?oc=5",
       "date": "2026-12-12",
       "timestamp": 1797062400,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
-      "region": "美國",
-      "title": "美國住宅太陽能創 2020 年來最差表現 外媒剖析三大翻轉動能 - 商傳媒",
-      "source": "商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNVFRibW9XaXJvVzk4bHBYUVA0Z29hMm02LVdQcjJIVldkcFNNa0ZIbER0dkk1Wi02SnFWTlBRcEM5ZEhLV2dSVWUwcEM4SVBJbk1DR0hDbmR5OHF5Q1ZsMmVTSnRwTGh3S2VlTlp2Q0FfcWN1VE95V1NueXZyNURjY1V5cHJscG1Ga1pUNy1BMkpLVUxUc3psNlRqZzR2cThLSVpDWHYxWks4WUhtY0p3VWhqOG94Q0NxZ0hwWGx6eWt6MEJlWW5obkw1SktWLUJUQ3dFRTd6SjNUcDBvVUZPcHhVTG9IaWdmY0FsUUdNY3dDRk1kY0tkVG9ZSGtzVV9DeE92WURvaHRrYkhsMGV3UXpBbnhfZ1djNUcwTkZwT29Oa3BDUlUwTDJxbU1mdlJhNEd1dU9LQWZMcFpBSW5FOEN1VDhLS1pmTnBhb0l1M0EyQTBuRktsZVhDaTJLUzY4S0xhSkhTeV9aZjh5b0hHcXZMVWVqUjdJTE9rQjRDRUNheWYtYy1KZFUzbU51WEJJY0NzeG1kNEFkbFg3eGlRU1B3?oc=5",
-      "date": "2026-12-12",
-      "timestamp": 1797062400,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -405,7 +495,7 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxNV1V1SjB1U0JjOXhjRHpqTTBybVNoUlVJR0NtREhEQjctY2lpR3NuREtZbEZmb3hHTDB1Z3dOT1lZWmtweWxpQnkwY3FUYjN6bFpacXNSQlFlS2Z1d1dldndtbURGN3VRSHdNVTBwa0pjZ3A3S3FMMmtROE0xTTZSUm5UQlJDeU9YRVhOdkZObkN6MFNkQkFzMTZ2dEZ4Z1hMN1c4TnhMNFpRbE1FaS1qTnNxM1FoZzdOSEFLb1p5eXpaOWlkOFdONm4wUlZYQnhCYTFDZDdOLTA1d1dSSjg1ZEVabWpBaVFWNzNaU0NJSk5TRGgwalp3ZFBHNTcyVWlNLXZIbWhWWHdNcTdHeExnWVJSRWg5dmpSUzkwR2NTZWFaTlBRMkcxcDc0SWFpVnM3bGlJUnZhVUpjT01iTUsxaFlZN1c3ejlhVlBFZWtrdTRtdkNLZTBjM0k2QTBVYmExcnBWMGJBOVF3Wkx3OG5nWnFDTlpGTHpjOTVqZXRVZHVxc0dxWXdJWUFZdTR5UkxSZTdYeVpPWUd0cWxSQl9rVw?oc=5",
       "date": "2026-12-12",
       "timestamp": 1797062400,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "台灣",
@@ -414,7 +504,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRkVKTDJLZVdrTUprcy1LWXBvWWY5NUIwN1haMGpiVEpsMDhlRnVvVDhsX3ItdTF3OVY5UGt4Sk5SLXJQSDl0UDVNcEExekVOb3g4N0p2ZXk?oc=5",
       "date": "2026-12-11",
       "timestamp": 1796976000,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -423,7 +513,7 @@
       "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQSWRRNjgzRk1tcFNkM1lOREFkWTZQTGdzdjJNYzVuQlI4OHh6N3RuR1JkcWlIRUxTQjlkNEV5allsTjZTdl8wM01Rbm0yZWhQclBSMmVtOXBQRGhSNnVBWlBWX25WT1Z0X2xyUEcyMU5jYklnOTBOak92TjZqMllaUWZCSnRpdmxRM1pmMy1yZGJKdW4tRmg5NzNRSlhKSWZZbDBFRlRlTndpQmpZdURKbFhaSU91aWFoZUFBRFVHTUlEWDAxUy1hUFZZUmJ0NDdBb3NIOF9nbm5hRm5EUl9KaTZaYWdObEV4OXd0M1pBaE5OMHVWLTVPWXRaYWt4aVl1dWNjX1c0amJIN2JsU2NWNDNEUkNJTlZVdlVGNkJoM3hFVzhsYmZpaDRfTjM1MU9HYWZ2NXlZbGtZZjNETzR5UE1vN3BIX3ZTVVhnZTRBckFqYy1xU25VSTVIMm84SG5ZNWd4REZ3ZjZMckNITUZsZ3hDTHV5dHBNRlhlalBfZVpEVjZnM0lpaWY2OEMzZEpQVXdyYWEycVlid1p4RGdRZk5sZXFfTkhaajI0Yw?oc=5",
       "date": "2026-12-11",
       "timestamp": 1796976000,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
@@ -432,7 +522,7 @@
       "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOcVlnblViZnB1bS1OUEFYLUtKX1lBSFloRjY5aEJRcU4yRmNWQUp6Q3k4ZGdlSDRpTVNCcVRrNzYyeERldU5EUFp4QTN3QzNXSjM2TVlDdGNGcm41S3JMOGQ4QXNIRVBTVkdveXM5T19iRE82TXRxUjFwN05SZlhTcjNfdk10NGVub0xVR2hVYmF1RlFKZHVmQzhfYTl3M1psR29Db0hWanBNbGZJdnZiRmstQ2xTQWZpb2lydm5nTnJ2WWVRcnh5QnZjODgyLUFQMVhQTXZVcWZlRUZJSUxBNG1XbkV6ZGhBd2VUSDJidGY0U1lFMkpZdWpvXzFrMFBhNi14S0p4SmxjM3BQUnd6N2xxVk5GYlZSY0EwRWRHT0t0LUdmM0diQ1JBcG9maFotWkRsaUl5OHppRzNIb0l3VUR3RHdsRXp2YVpWQjBzbE1HSGNUaUU4WEhTS1NqSkdTY1hvUHlQZjRmWi1PU0tkNm0xcTU4Z29aalNkcGQ1anIyNzhfbjQ2M25FN2tXdXkyRVVjb1Rn?oc=5",
       "date": "2026-12-11",
       "timestamp": 1796976000,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "台灣",
@@ -441,7 +531,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PTURFUXQ4NHJ3UlhHWlZ1bGh6NFJ6dTMxSjJDWm9KWkZQX3hkQmN0OFpwbzFOOU1pNFY4bEdCNkQzblYxRmQ4d2hRT3Njdw?oc=5",
       "date": "2026-12-10",
       "timestamp": 1796889600,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
@@ -450,7 +540,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBod1lWT2ZkT0h6Rm1nRFVUVjNmaUk1d2hHdGk5amhZNGs4QmlmTmtrZHJhR0IxTnM2VHpSR0hMMUtqUS1JMkllV0U2S0h5Zw?oc=5",
       "date": "2026-12-10",
       "timestamp": 1796889600,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "美國",
@@ -459,7 +549,16 @@
       "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxNbjE2QTE3ZEtkSW1xMEV6TUpRbmttNE9yUjRUSnhoZksxcGlNY19IT3c0V1V6TEZWMEJwcHFBQUFlS3ExZV8xWS13bUh0d0lPWXdWeFFKU1dQNmppUFJIZmljV19hTjhURGp4Z2J0UFBNWEYtdGgtNDRIWndaaEpMYzVYLWNYQkFBdmc5amc4ZHZEV1pheF8xWVd2cUkxUjFyU2N3dXhPdEZfdVFkNF91Q01xUGtPQjd4VlplRVB2bmZTQW5yNm1pQ0RhY3NxOThUTGdBNGN6YUlsRFNrUUU4XzNweGFUV0F2Q1QyZ3hxMTZOaGNadGxoSkdHRlNPVkFubEhhQ0V3UGZqSllYRFVOeTg5OWVCMm9HZTg1T0plbTRJSThrWkRZU3BmSXo3dndJVmRabTB2QnlRbU0yNXJiR3dIWHVTbHFKdGZjVjl6UXU3UUVPSUdoYlp6S0NVd3hEYUtnMmtPNFdMM2tmaDZLQUg4bFVfYmNNaFNzRXZkT3J3SG5LYTFRRXMxSjBfODE5NkZOYTBnbXpxYU1WWU54enowLWIwUXJsazc3cG1fZFdJZjRkOWwtTEZDOUg4S2dJVTcwYg?oc=5",
       "date": "2026-12-10",
       "timestamp": 1796889600,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "不只屋頂！窗戶也能發電 鈣鈦礦太陽能搶攻AI、太空商機",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TdWFLaWFSWHVsY2FzcFh3TGY3LUJXT1dhTzFpR3N0Z1huTTczOFVfUmpQaWxIWTN0LUZ5UW9Ic2xjaWhTbXE0OXEtc0F5OHZZU0E5aEE3V0ZkUdIBX0FVX3lxTE5HOENUOXpjeUxGbWxDX25QMTZXRG9LZlktLUxPTF9hM2pnWjdoR2RhcF8wemNSd0lMUU9yZkxPZlliVm83UlpGZ2VFWXRHOXNDR3p0YWVZUWYxSDdLSTNB?oc=5",
+      "date": "2026-12-09",
+      "timestamp": 1796803200,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "美國",
@@ -468,7 +567,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3F1aG1OTEp5WmdFWWM2MFBiZjNrMnZybFQ3XzZxOE1DR1NOYUk2eTZZdi1Wa05haVl4T2l5ak1OLWxtS0ZIcTJCYzVUOHBUekZEeFFwbFpWT2lBTkFUeFdIb0lZUXFaSmk0ekc5N0dpbjR6Uk10WmdYUWota25McVNTZUJwSHY1c0JQTGR3?oc=5",
       "date": "2026-12-09",
       "timestamp": 1796803200,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
@@ -477,7 +576,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk15THZzR3djMDF4MDNhdlI3S0ROTUVLRWZhUHo5cFNjLUpqWElVTGFHWDJvbEtMRExJaWk1RlV2bndVTUNZNmJWcnZUR1puQVpvdmlUenNwQkdobmJJR2ZrRTRFM2VqZGw2Wnh4S203YTdNRktUeDByUFNrYU10cnRNTEswN3FpOGd0a1dNOWV6M2M0bzYxcA?oc=5",
       "date": "2026-12-07",
       "timestamp": 1796630400,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -486,7 +585,7 @@
       "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNekVwNTBaTnkxZUdVenlxWVBQUzFmZHF4ODlDRUhzWnJZb3hFWTVHdEt0M0ZMNWVPQlJvYk84LWhWMTNlcDBXNVVYZHd4ZHc2MGVzckpvS21aLVdwbE1aN19Wd05nYm12S2JIV0lpODhkVmJnbmVUMUhyWEdmV3A3S3d0OGplMk1pc0pKWnVOWjc2eHpTV1pPX0dWWDAwWWRXOTFybDI5bnVzS2g3bnB6Q2RtQWgwOTlQTGJqbUNGZVV5TnI0MVlUZlIwYkVhWUlFTEVuUVM5cEROMVI0TE9ya3ZER3pjTWhNdkNzMlVTRUNZeFc5S3ZrYlB1QkY1SV91Zkh3WDJnY0NJVENKTkF4eTBPRlZxcDJfbUl6ZzVCQVRwdXBDUzdCdEo2eW96WmdVcUVUVmJaZXoyWnRvVjhPR1J2OFJuUXJ4VWhIUjdXejdkVWpMTHk3bjRudk90N2tTRkJFSmNiRkRHaUJxa3NORjdVRGcyZ3ZIM2pkYU5FWm9tLVRyVUdZbG1YcHVIRHJYN0FFLQ?oc=5",
       "date": "2026-12-05",
       "timestamp": 1796457600,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
@@ -495,6 +594,15 @@
       "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQ0Rza1BlemhDcEw3a3FUblpFbHNXT2cwWW1Yemtkc1c5VktFdmFSQkVHWUJSU3VxU2ZsRWJPeTdMVEQtZ1l3UUR4eU9WZlR6UC1jMXRsRGJXeUhnTHJxNzB0NGFyR1UtMkZ2QUctNGVqWVNrc2tvSW5YVVhpQ1NSbko5VzFNc1ZSNUZxSkZwM0loQmZMSGo5a1JFT0NYMkkzdlhhSm1fQ0tIdFQyajFXUXlidHZOR0lucmgyajhxeFVfcnhmQmdXMUhVeWxvTHhzQ2hwZFlnbzF0aEZCTlVKcnA4MTZuZzNHb0JEb2xUaWJ0MUM4Q25zVGpkejZqT29TMlhXS25tNWpjTkFkSzJCX1JaLVRldlUtZnVMNVVZM1Ixd3ZBY3g4WkdBYnJlMHE2TXNLR1dZakgySkdSMVo2dDVUQlB3T2lBdnpjaDkwVjNHTEFEU0pRSWdMMDlKdzNJalJ0WkJjbE91Qk84ZXo3MW1aMkUzVkRBS1BvWlk0dDVWRmJjeEFLR3hYRHFnRDlVZ29CN1lTM0dhZDU2MXpubHJYeXo0bFR4VFN6NEloWTNSWWxhcE9UcWlqMWJSZw?oc=5",
       "date": "2026-12-04",
       "timestamp": 1796371200,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+    },
+    {
+      "region": "台灣",
+      "title": "經濟部宣示 光電板推動鎖定屋頂型",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ka2NxSWYxZlA2bElQYU1BMG56MW5sUnNVSzI2enNia01YbG1WSk9CSzZJbjJDX3ZSQjB3Z242dnNTN3ViSDR3R0ozYWNkOHp50gFWQVVfeXFMUDUwcEM4eG1QWGhTRURGMGk2djd6TGs4cVl4Uk5NN1I5TjlSNks5X244VXpRLUVyOEpuYW9qTmJod2k4RjEyTFJET3M4OGhqUHJsRlE4UGc?oc=5",
+      "date": "2026-12-03",
+      "timestamp": 1796284800,
       "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
@@ -526,12 +634,21 @@
     },
     {
       "region": "台灣",
+      "title": "台南人都喝太陽能光電毒水長大？台北市府選前就幫忙澄清： 就算損壞浸泡也符合飲用標準",
+      "source": "風傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XclItNjhSTnkyRE1PRTdIV0I4NTRwS1dkQmdUanR5dEQxclgtVmFuS2FPdHhZZUhIX2RrQ1didUFKaXg4cjdJZzU5ajRmdURk?oc=5",
+      "date": "2026-12-02",
+      "timestamp": 1796198400,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+    },
+    {
+      "region": "台灣",
       "title": "SpaceX 將併特斯拉 台系太陽能廠重回C位",
       "source": "經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92d2tkOUNxVW9JU0RJRERkb2xhbE83NDVGVnRvR2Q2LTl1T2l6VmdLV1NaQUJKNlpRZDh0dWtpTFBqX0Q4bG5ScUE1Q3p2a3JXSF9lZEtmTF9kUdIBX0FVX3lxTE9qSWFaSk5nNXQ4THY0dlhVdTUteTk3YlE5M3JlYjU5c08xV0V1cldoU1pVVmkyYWRxaWFOSUs4TWJYa2pFYlNGRFFNc2t2R3VDRkdvQWx2SlFwNUUxOXdr?oc=5",
       "date": "2026-12-01",
       "timestamp": 1796112000,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
@@ -540,7 +657,7 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZkNSaWxkNjdvWDRZbzZYc1QwYTl3NkhEQTJ0eGhqaHNweGNUQVJFOFptSnB3Z1g4QWxFMTRrcl9uQ0V1dVdMUkRGZWhodmRaejYtN29kX1k1RXYzengwaFBoLUttQTA3akJBdGJWd3VmbS1EMjRBZQ?oc=5",
       "date": "2026-12-01",
       "timestamp": 1796112000,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "台灣",
@@ -549,16 +666,16 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13d3dwMkplMGJFRERpVkxkOXo0elUzaklKYS1kTWxnVlZicU5MeWlSLUl5c2dZajZ1bHRkb28yQXJmeXZnM3ZINkFKd2t5ZG5pckUwdmtHRkZaVE1oc0pRenVCR1FIRkoyZGptWk5IcUllZDI0VWlObDVBQy1nZw?oc=5",
       "date": "2026-11-30",
       "timestamp": 1796004664,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "台灣",
       "title": "水庫光電、核電公投、燃煤退場爭議一次看！爬梳台灣能源轉型關鍵",
       "source": "ESG遠見",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EV19zZjczNDUwcjFrV1Rhd0JKWkExRm9TbDZZQml6TFN5ejdNZkJNOHhLX1htYl8xNlJFN0taN0tGaVE2ZkNYQ1V6c0hEQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYeTJWdEc2UTdyZXVjdC1mZDc5alpKWTZDUmpJb0hJWkZKZWdEMWxxQmZiM3FMejlRQ1NyekN0UjZwUklGYjhPbDlUZFpFZw?oc=5",
       "date": "2026-11-27",
       "timestamp": 1795766400,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "台灣",
@@ -567,42 +684,6 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZaDRac3IyTUprbWJnQkhkTmxpSk5MS08wa2pPMHhSMDNqMlZKbzN6QzRycFl4Y09rOVIzbXN5Z1Q4N0k4Qkp2dHA2WVluRkRZU1FfaFpCbDVFbnBMY01LbUJRTE5yX05WMTRMcVV3VVFTbU9iOXFLeVZndw?oc=5",
       "date": "2026-11-26",
       "timestamp": 1795680000,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "中美晶/聯合再生太陽能模組廠落腳德州 五大優勢出列 - 頭條新聞 - 新聞",
-      "source": "MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0xOQmd2ODFrT1ktRmpkZzNWYWEwSnVMd1hLYlNrOXFSblgyNW96TVVIdm1XQVFwbG5QTDRwLXpjMTRMVHNGblJJSGpjQy1xaHdLakduZjhJYnVxc1hDb0FaZjZ3VFlmMm9Rbk1qLWN2R0hmX0ZUZ3U4Mk9yM1paRFBiYjl1V25xbW91Q21xeno2QQ?oc=5",
-      "date": "2026-11-26",
-      "timestamp": 1795680000,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "水庫設光電，誰說要環評？藍綠攻防爭議釐清",
-      "source": "台灣事實查核中心",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjYxblRTYWM2Mkdha0lTbk4zUVU0MjhHQ1hRemdvcFpYZlRPS2FvbmZTbElIb1AyNWp6Q2VuTGZhbm1fenJvQlgwOHpNTVVMMExuNjFjQlJQWHhRdDhVTjQtQi1MZ0VEbFhXdXliX01sc1h0aGlnWTVlNXhwYm91ZmFydDc1X0NfQmctS1ZpYk4?oc=5",
-      "date": "2026-11-23",
-      "timestamp": 1795420800,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "台灣綠能產業屢爆危機 李長庚：國泰金未來會聰明投資",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNT21KQ2dxSmdZQ0lEdWZVYjIyeWlsZHl1NkdBdWQxTFRtbVJOSVlnXzdELTk2WlNRTWZIejk5RjhCal9RS0Q1UnJPR2tCNmtfNnZPZ2E1ejh1S2ZObklUSHVJZXVxLUl1bU9sWDJIUnZlLXRuRU9OektRM2Y0NTFGTHVXU1dHSDh0d3BhWEpxcjhQTFVrcW8tR2F1WVp4dTYtR0p6V3hVaC1MaXB1Z2RGZnVJSF9JSzRaMGdRTWphQ1hHNmhjT0NBNVNjT0hxMlhGUWxIenBUdWg2VDZrcjVvbTh1LVJSTDlwNV81dTRUVzc2Y3JQNUF4M3BvaU9CZWlBWUd5aEJBc0Zxdm1Bb0Ric1VieUVZWlplbGFNLVdydklFTG04bjh6SjVndldwVWx4VFF0LXJ2Y1FKR0pJV1lqU1ljd1JRV0lJWHZtNHNHdElsQQ?oc=5",
-      "date": "2026-11-23",
-      "timestamp": 1795420800,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制",
-      "source": "台灣事實查核中心",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY25SV0hnUGZNVkgzeGRkcXA3aVg5X3lxT211eFJzUjV5V2VjYWxCbmVDMjBrdC04WE0zMUxVcWlBeGN3NlV2aGFlWHVrUEtGb0JjckVfa1ktVzBGSXlpVVRuTTlBelg5dU9SNUE3UzZOZ3NJa2wyckcxYmE1YW9xRV9yVkNMa3RpNjdLZWUwTQ?oc=5",
-      "date": "2026-11-21",
-      "timestamp": 1795248000,
       "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
@@ -615,85 +696,13 @@
       "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
-      "region": "台灣",
-      "title": "越南綠能新創陷融資荒 台商：台灣智慧儲能技術有助轉型",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wWG1qSk1BMHpYc3dPMUtJWVhlaHdPOWZibUJGMnBrM0JtbjdJUGJ1d0NzWDBsMGxtd2hGSnY2MU41ZlUzMXFDc0hnUzlndXBKa19SY0RDRkc?oc=5",
-      "date": "2026-11-20",
-      "timestamp": 1795161600,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "台灣沒有獨步全球美國也有水庫光電板！當地居民反應曝光| 全球財經| 全球",
-      "source": "聯合新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01UkRWeEZzbGlTVU50NERxMzJ0TG1WUHVRN2lOOVFmdVc5X1dkMTFpNzZUeEhuOVBLRlBHWG9OalFqUE5yS3YteWp0WGNMTjhf?oc=5",
-      "date": "2026-11-20",
-      "timestamp": 1795161600,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "水庫設光電板成選戰攻防 光電七大公協會：水質監測過關",
-      "source": "公視新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94R3c3cEFGNFlpcGY4a2lOc19DMHRpdU12NXd0RlRXQkFVQ1VKRjc2YVE3YV92RFB1ME5Ib214d2RGQWxEdzZJOW15cWVKZlk?oc=5",
-      "date": "2026-11-19",
-      "timestamp": 1795075200,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "歐商會：政治內鬥阻礙台灣綠能發展",
-      "source": "自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tX3hYaHBCbmdpYVdQYWxTNGlDbjBZY3pSWE5JajFOTlBXZ0Zhd2hUWjVtMk9IYmlXLU5nME9ybDI0ZUVJaHhuQi11R1ZtMm8wYVF4QXNB0gFbQVVfeXFMTXpDemJfSWZ5WUFSMk4tQzdwUkd4MmxyMHlKZklaWkJpMXB6OTAxczhhT2lPQ09aWnNpRUNKSjBZZ0YxN1NzUWhwRlZWTXRIMWFfQ2NPN3BQTE5Faw?oc=5",
-      "date": "2026-11-19",
-      "timestamp": 1795075200,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "水庫型光電應以水質安全、公開監測為前提 七大光電產業公協會籲各界理性看待綠能發展",
-      "source": "信傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fUHJsMmF3MF9EeHdyOVRvNFFiTTRDbzJqSGk5LXZoWEV5WHNuUnZwelRBQl9jZXNUc2d5M2FJcFVlUEtkZUNmRzcxclU0Q183ZTg4a3dQM3BUdw?oc=5",
-      "date": "2026-11-19",
-      "timestamp": 1795075200,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "不是馬維拉！經部證實：水庫設光電馬政府任內「實際招商」",
-      "source": "自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IU1JmdVAzajl5NjE4eU9kSTY3Rndnd2EzM1YxSTRxSTF2MG53N052aDUtTDBDakJjSm42ektud3dNUXAwbjF4dXJkNFd6LWtqYVZEM3VVakdjRmt1WElv0gFkQVVfeXFMUGU1a1BLeXBoZmpLWHoyV3p4eHJJSTdEUkJaUWt6MV9TQ09LbFl2VU16cm1fTDdBdW5JakJ2d21DbV9GaGdDeWNpQVlZQ1NfLUxiZmZ5V2poQ3NHWWFQY2ducmhoSQ?oc=5",
-      "date": "2026-11-19",
-      "timestamp": 1795075200,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "AI帶動綠電需求暴增 蔡佳晋：台灣面臨供需失衡危機",
-      "source": "自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIOFRvb1JmVkhIRkU0MjhoMm9nbzQ1UDJXWWZ2ajg5U1JqamdzYjMwR0ZOdk52NHNsYzA1QXV6a3RhUlRzRklMWEVYelVENkZIdWQ5dkNVX1BJZVBKaHZn0gFkQVVfeXFMT2lMcVFZM3VmYkZqcmIycUpKZExmcWFOYVk0cmxOR2x0X0RBemZod0ZOVVR4LTdkdnRnZWVpT1dFNVg3MXgwTnA0aVdZV1hUN1F0cEtFYUxkX2thUDlMcGhYX3Y2eA?oc=5",
-      "date": "2026-11-19",
-      "timestamp": 1795075200,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
-    },
-    {
-      "region": "台灣",
-      "title": "水庫光電成選戰攻防焦點 七大公協會：不只台灣做 國際多國早已設置",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUFsQm50WHMwX21iNVhKTXFaQ3k1QVJRaWpMOTdRUzQ5YzJ0VmlSTFVxd1ozV2o3OVNmS3R5enppbXNvY1h2OHN2MHhDSjdMMUdSZTY5ZURYNTTSAWBBVV95cUxOZTE1cWpWSzVWbXYyRnhIV2VXdHRzbE01NkRrU0djOHRmZEIwWVE0S2RfZ05zRTk3WVotX2gxSjBFcFN4QXVHUjRjZll2cTQ3OF9oTDdsM25GYWRibGFRbHQ?oc=5",
-      "date": "2026-11-19",
-      "timestamp": 1795075200,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
-    },
-    {
       "region": "加拿大",
       "title": "美國再生能源商rPlus Energies獲4.5億美元信貸 加速西部太陽能與儲能布局",
-      "source": "PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmFBcjN6bTlDalIxNG5sREwtbzdXeVdyWi1RNnVSR1NrUi1ZZmJNazdfRUgtYTB4RWwyRG4xUlYxTks2OTZ3Qjhsald0bW1lRjd5dkxONlNNZndBeGxJcy0wQUdLU3JjeV8yS2hDNXNTZFhHZmtWUjdqZVJYUkMwX19Ld3RUNWJUQl83Tg?oc=5",
-      "date": "2026-11-16",
-      "timestamp": 1794816000,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "source": "ENN台灣電報",
+      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1fYWRobV8xV2NQN2MzOGoySjBkUEVZSDFaWVFTdDZ5ZElraDdxNWZrWGp4T2xFMGU0MkE?oc=5",
+      "date": "2026-11-17",
+      "timestamp": 1794849273,
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -702,7 +711,16 @@
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSVVCYTVpeWZCRENFOGMxSVU0c21PNTBDWGk3YmxMb1EwR3U3NXlmRTF5RVAzR09RWTRLTnJtSTFDTFVOMU5HRmp6bGRHVmZtTk05T18xaGdTaUVmV3hobzhnUmo1enBFWXdya2ZSckVmeUQ2LVd5Yl9pMGZSdGlqR1hzdWIxcWc4WUdKZHBQM1FadlRvWDJiVmZJOFZYNDdEWlhEVS1WUkYwZUFINk0yMzRhNXdiemQzdW5MdGJZclRnRkFMMHlrUUUxdnhaQ0swcFdLWDYweElCam5rZENqdEVZTVJoYVFaXy1POEJiNkVSank0YmJPdFpVWFBkeEk?oc=5",
       "date": "2026-11-16",
       "timestamp": 1794816000,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+    },
+    {
+      "region": "加拿大",
+      "title": "因應美中局勢與關稅衝擊 歐盟與加拿大結盟深化合作 | 民視新聞網",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WVGU5b2NPQVlaYjZRZnlSamR3OGVpZjhEVlJyd2xjWkVsS0JPdTJ3Mk1GS0xhb0dCNk1rTFdPYkVFb3J3R044US1OM1hBblBvUGZITzRB?oc=5",
+      "date": "2026-10-30",
+      "timestamp": 1793343600,
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -711,7 +729,7 @@
       "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPS2MzYXp0aEVRVUZpZHhRZGF5TklESElac3JJak4wVFFteWNBWm1ibjV3RjdrM2ZycW5lTlFobDhxLWJLUmwzN19YVVF6dm5RS2dKMGpyMlNkWnVMZEdBZFc3T1B3cmdKQ1R1aFEwQ2JhNlZodjRzbnBKVFRQMHB6Wm8zaHRQem5zT1cxR3ppd3RzSEE5eDFBTmt1R3JvRVROdHl5TTZobVhfRUpVMGUzYnF6NVpyTE5MWEtwYlNfLWI4Y2dNcENXS05MUmNfNG9iSHI3ZDJ0UjJLWHJvX2w5eG9NVllSVzRmUTBtVWZidWpCNVhET25lbWRXSTFVaE5ySjBOMnhGeHU3WUliS2toMVpLUlBHaG1fU2RNODhQOWpjMmg3dVhqZ3E1eml2T1IyTVJaZ2R6bnBjb0h3Z1BHRUR6bktfZWdfWkd2aGNYWkZfbEZfa1gtZDhvV1JqWUR2c21kcDAxNnlhYjJSNWJoYXFBRFBZTWZ2bFFTT3JmUm9OaG50dUhLX1Fxd1BZSW84RlAzLXN2UzM5MjZ0Tk41YkVKd1lKVzI5MHRJWWhQbUw?oc=5",
       "date": "2026-10-29",
       "timestamp": 1793257200,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -720,7 +738,7 @@
       "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQd2M5cHR1OUJiQ2dNWGxKR3VVRUt4MUhxT1pCUm9ZemlsNzdmZkdfRTFXZk9LNV82M2g2cjBFZVpPcFVsNmlzU3FNZVNWOFFyNEExOU1fancwdmRmTnNJY2YzMDVFdWJVMzBWQ25PdnlFMjJHeGpfdG8xZ1UzX0Itc3JTWEY4MGo0LWxFbzNYOHZZbXNud0RSQUFpRGhaRXdxRzZXTXlvQXVqUTlXaEQySllCeE5xUkx4UEp6LVh3RnNUWWlxbVhKTmhMSk5fLWQ4RFhqVi1sLU9MMlYxczhjeUlOZ05PRy1od2Q3NGx6dzQ2NlBBWExnd0tRS21qY0ZwTTk3Y0JfZlk2OWp2RXZQQ3ZjVDZXNG55LUEwb29FZ3F6eWZmQldORm9URkQ0Q3JmMHowSjdxTUJjeG1DYUlyclhrX2gwZjlXQjlJanZGeVI3cVZ4dWNmYjZScWhBVmpaTXhpUTRvc1VyaHFWcWc0?oc=5",
       "date": "2026-10-24",
       "timestamp": 1792825200,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -729,7 +747,7 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa3dfeV96cy1lLTVjcUN4TlBmVElUTWFONFNtallNR2lnOTZNZTFxRUJjUTc2eTkzMk02MzBybGpHd0lXVGdtQU80NDhWclBTWlJ0cUpSWFJ5RktudUJYQm1nNUdiSmk1eHZqZ2FPMzZZWVBpbXJRN2gzeVUtbWxGZU5PVU9KX0pKR2g2Rg?oc=5",
       "date": "2026-09-28",
       "timestamp": 1790578800,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -738,7 +756,7 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOallqUWtReDd6NUdGUjFyajF1b2psVXIzNVVOeDcxdTF2U21UZWR2MVprZkUwakN2a3ZxWWJ3dnBuUnJtdUpFaGVpTWhEaU5SdU96YnJyYk85cDZLU0xSYnVjWG5uMXJYck5aSzBYYnFNSDgxaTVfaG5WMTlBOXlPdnNHaVVBdjhUZnRMTA?oc=5",
       "date": "2026-09-28",
       "timestamp": 1790578800,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -747,7 +765,7 @@
       "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQZU9MUUZrdHBoSUx1c1hGcV9ZUjhLbGE1XzcxVmZwTnMyR2xsWGZjY3NRX3Q5eHdVVFExT0pxY1llTkRkMjN4MlVxUVdyaXhvUmdFbDBZcHN0bGI1akVyNDFlTVdnLWVIQkxHZzFWZDZleXV4OWRuMG5VeXVNMXAtWmVyYmVXbkxONGREMU1qWWM5REtSYzhzN2lHc0JYTllsU3prRFZvVlBmcmtfUndBd3NlLWcxRGYzTjVReUFHbXlJUkNIRm9fa2ZqZnBHcm9ucm1WeWh3MXdoX0R3S19IRldhcXA4cklPY3VwZkMzbmozZW9hdFBwcHlQeVhEQjhPUjd3V2tPenh3Sk00WmhDdW5qQlRaUXNqcWZDWXpxNDNXT2FXLTN4VXAyYlBuU3FjMzVtM2xzRzN1bVBfSF8taVZBeURDSWhGVmpvSTQ4cHVXQmhiZld5V0ZKc050ZGtCZWRneVppc0JtcjhKamU2b0lzZlJ6blBnbnc?oc=5",
       "date": "2026-09-22",
       "timestamp": 1790060400,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -756,7 +774,7 @@
       "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNb2lELXFQb0RvdWhSanRnak1JNmVzU25LaGV2blM5eG1lbGVMTHo4WUNTMjY4TFVmSzNkNXBGd2I1R0FnaXdvVWRTMmMta1VRbm45R1F1WmNHLTZHUDVLekRQczRia0FPOUxlRGNnLVZHLWhmOUR6WUMtWmJqN1FCMWJLdmw1WTM5NENQd1NLZmUtVi1aMnFHZkpyT2t1VTlKQ3ItLVE5dkFSazdoU25HMjlOT1dyVlZJNklXdXNTX2hpY3FuYUo2QjZGVDlwQUpKbkVmYVJiVk9ET0VoZHlMZEs3enRlcmRnajJqWEtLaUYyRVZ2dTVLODhTd1VONHB3MHRfVUZfZnNRMDBGbEprOTZTMUMtN2NrRW5xWUZPNng3eGNieTdnZEEyYzM1eXh3NEY3M0tBRy1IcTlwNmVCdlcwV1JSV2pYcWJfNEo0QS1PR0xxbExFN0FteWpqX2xpanpIOWVFNXRFWnJobzJGcXMtUmc4Q0p5blY0aVBaWkdvVGpjSHc0VzJuRnpyNFU?oc=5",
       "date": "2026-09-08",
       "timestamp": 1788850800,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -765,7 +783,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tdk9NMTJ0VkdaeFVmeklqSDJMYzFFWkpIdjQ4NzRDT3VzeW95MTRpVW5mR3VjbTJkRmxlTmlrVVQ5Y1R3LTlvWlpzQVhjQnYtaG55V3kySlQ?oc=5",
       "date": "2026-08-17",
       "timestamp": 1786950000,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -774,7 +792,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNeUhZTzVoVDdfYkF1WDdCdWtRM09ONWk2SlVkVlVOVE1iaUNXRUpvU3V6YXdKYlY2a19mWU12Nm5zSVJUbEhDekJVeEZadw?oc=5",
       "date": "2026-07-09",
       "timestamp": 1783580400,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -783,7 +801,7 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NblA4VmlYdUh1eUJ1eTRTa08yMDNTRzF2Q0RkdE83MTZDc1RISm1Xb0htODJrYjhnS2JvT25qbnREWHloY2VBcU5hamdWZnRrSHR5THV2dENXaWN3eWlVSEMzWU9JRW5aYl9fLUNYbER4TmtJ?oc=5",
       "date": "2026-07-09",
       "timestamp": 1783580400,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -792,7 +810,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVmVlNTk4MURtLU9VZkFOSnREQzBTTkoyWjhUZEtIVGFqZVpYSWxtVmQwZWlKMXFMQ09JUXhuWk9jeDh1Zk42dm9WTUl4SlBoQzJUcnFVM3ltb0t5dUtXaUVUS2RJZEpieDFYeHpFd1VJc1VIWkJPdk96RDhnMzAyQkg5UW95SzJvZEdwLVNWX0Izdw?oc=5",
       "date": "2026-07-02",
       "timestamp": 1782975600,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -801,7 +819,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0loNmh5NC1pSUpOMFg0UTBqX1pLVFVVZGxENzl0aGZ0emtvVkVMRmtvZ1dodm1wZ1VXdlBjVlkwZEhXMVdXOXVCUzcxamx0U0dtc2N1ZkpRLXZUaU1YTkxpbEs3SUw4Mjk5VnVDNkhSekVDRkl4NVJRTlNOOE9oUXQzTlpSNFd6NU8yd1h3?oc=5",
       "date": "2026-07-01",
       "timestamp": 1782889200,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -810,7 +828,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPb3ZJV3pMWV9RT2Q0S0gwZ0VRQTFEay1obEd0UkhsbW9iQlN0blZLelN6NEFtNWw2VXpKbXhuQVE2T3hOR3F5VUtKVnI1aEJhVl9renVJU2Qyckg3b1ZIRFZaQWkzalFYSlU1Y0NHX2FneE83Y0RPeFNmalAtN3pva3pmb044d2t1d2pObV9SVnFSQ05HTnVRWTF6Mmcyc21RLXJ2d180czdxYl9TSURkZG5UV3lnTzVzektLRXNMeVBTZHl5NjhjSjY0ZnBCX05xX0lFbHd2X1Z5c1VncjZsY0VUWl9IMnNnWE1hVC1helRwaTZxdVE4ZlRCTUt0UnBXcngyQjg5M3pWNmMtWlMzRC1HZUNoSkQwYUM3QUp4WDNFQjFtTHhR?oc=5",
       "date": "2026-06-26",
       "timestamp": 1782457200,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -819,7 +837,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbndiamNKaXU2THQyYW5QaW1Pa29aWjBFLURGaThpZWtjbUhodzgyR2NIdW01V19tYlctdk1aZzZvUHIyOVhsNm9JYUo3aVpKM3Ffc3Y2M2FuZkxsVnQxWnIxcWZWb0FSaGozX3lNOVdjdHhVenlSY2NkeVRNUVBFYUpXclEyb0llaUVJLXJ3?oc=5",
       "date": "2026-06-24",
       "timestamp": 1782284400,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -828,7 +846,7 @@
       "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPc25wOVZNRG9vRXlwYjlaeVdYTGRBeTBnWnU0WlI4bHhwQnZpUmRCOEFiR0swWlR0VUNjYnRMb2lmQ2NsSVdROVFkcTR4enFweFM0NElwclprTGg5WElra1VrMGp0MVgtN29sd0l4am9qVTBJLXRRU3BWb0s4VmtwS2tUSjB0blpfSFZ2UjZtVEFZYWNvQlMzWlZPTjY0UTQyN0NiVWxQZ0pvUmZPbVNGQUtIbXNsbkNYWFV6RGlPcl9WTlM2cEdWVkpueEdCNFZuSmhiWVZyM0NYZWdWalBxNWZmNWlDZU9DUEZDX2IxaU9uZUNNdUhaVGJVdWFtVjNiMUFlenJJLVBMY0xaRHRXQVVUZDBoZUhWRm9YT2ZQRkt3RGw2eEV3d1VucUt6LWhEcTRBOGNSZlNKenBOVlFRZ2xKa0VSanI2Mm1TOEljV1hwZ2h6aGRILVp5MW83LURRMkl2S2xwdW5TY0RuakhYWWhpcmNIWHh2a29pMlRBSkRPbHpJSzZSVF9UYi16YlE?oc=5",
       "date": "2026-05-13",
       "timestamp": 1778655600,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -837,7 +855,7 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNam5jVk5BQ1p2d3NkODlYb1dnR1RaV2g1Y0xsSENTaGl6ZW1iZUpXMW92cmYxeUpUcmZLM2xIM1liR181MzU0WVJQNWhDUXNzY3UxX2F5TjR5WXlDejFIYmtRYWlPaDF0azBycksyZmlKVm8zejk3S3VsWExWZG1lNlZkZFpMVHpqY2t5OFJHUS1sOG9FWGpObXQzZUdDVFdYejJQejd3dWhfdVBxN043Z1Fndy1hQUVWRnlEM3NTaw?oc=5",
       "date": "2026-04-17",
       "timestamp": 1776409200,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -846,7 +864,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tYTJkNUNJcnNYRTQzYTMtU0g3ZzAyc2FONVo1dHR3LTN1RHduY25NSEJfNF9qNkhKVWdQVERrdWlabnhWcGR6c2EzXzc0R3NrWGlDYVZKcXhtUQ?oc=5",
       "date": "2026-04-17",
       "timestamp": 1776409200,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -855,7 +873,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Q0VCVTB0enNnWDF5Wi1OdU5IU1FyOHBsN19FamFlU1dmbWl5TFRGU3JyZlRNQ1ozZEdKQkY1X1V5SG1KRVpvU3oyZVljMUtY0gFWQVVfeXFMTmhrMXc0UDVGYm56bWt3Ml9VSjlvdVVsbUE0M0VSX0V3OGdGR2RKVlJyR1NCWjJqVWJLSWRFMEpFSWNhZjlSbDhESnpNUWxiR09ITk52S2c?oc=5",
       "date": "2026-04-08",
       "timestamp": 1775631600,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     },
     {
       "region": "加拿大",
@@ -864,7 +882,7 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpUkdqTnV6dmZnTGM5bjVXdmdkUjNLamV5azZhdjNlUUNqV29VOVRHc0sxM090dkhlNGRtZ3lhajItOV9pcjRONWZsMmllUmQyekJ1bzFweUFhdHR1Vjk0?oc=5",
       "date": "2026-03-20",
       "timestamp": 1773990000,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
     },
     {
       "region": "加拿大",
@@ -873,7 +891,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmXzhMUk9vSk04Sm01dG5DNnc5bTNKV1hfalhaQ1JFTUZNRVFjcUFrN3RHeEJpVGhQQlUtdi1YR2pRNUFWdExrUUV6UTBCekF4OWRSRXFIZ2U?oc=5",
       "date": "2026-03-05",
       "timestamp": 1772697600,
-      "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
+      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
     },
     {
       "region": "加拿大",
@@ -882,24 +900,6 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjV0h3aTVEUTBNSUF1RGxPZ1h1dm96VS1sZEgxblVjbG9QY2VoX0lnTmZldk1lSTk4Y1ZVVVJ5SVhZNVJweTZBYUZXZ25ubWFIN0VsYnktc0Vud2JCWGxSeU9EbmtvY2lzSU41RUxjQ3BFQkE?oc=5",
       "date": "2026-02-24",
       "timestamp": 1771944567,
-      "image": "https://rsil.tw/images/blog/blog-post-2.jpg"
-    },
-    {
-      "region": "加拿大",
-      "title": "地熱鑽出國際！「台加」綠能強強聯手 金屬中心從中整合 聚焦地下兆元商機",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ub3c4dHhSZUp2Q20yWEgwdkRGZTNkYThxRmlWM0szZXpzQm9xS1BuckJrODAtc25rYm9SOU13NjZRVG1hUE1WYW4wQlFjWWNiWi1oMnN3?oc=5",
-      "date": "2025-11-21",
-      "timestamp": 1763712000,
-      "image": "https://rsil.tw/images/blog/blog-post-3.jpg"
-    },
-    {
-      "region": "加拿大",
-      "title": "智慧能源週與淨零永續展圓滿落幕　國際買主較上屆成長六成",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkMzVDN1VNYmswcUlmam5QZjBEWUV2Z3IxdFJmZllYai1MSDZyZmVpQnRfdDRoOVhXM3dCVnplblFSVXJVZ0M3LVFkc0F5NmxyLXfSAVBBVV95cUxQUzU2X3JMeW8yQ2JscFdUN19jWFBPdkZfVDBBWWJMTHBUa2tERjVuYTFUZ084dU85MzJPSEdmQjhJZUVBOVZiWlpwOXFMM3FTWg?oc=5",
-      "date": "2025-10-31",
-      "timestamp": 1761894000,
       "image": "https://rsil.tw/images/blog/blog-post-1.jpg"
     }
   ]
