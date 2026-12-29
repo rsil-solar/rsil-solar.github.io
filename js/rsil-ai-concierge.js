@@ -125,18 +125,29 @@
       :host { all: initial; font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif; }
       .fab {
         position: fixed; right: 22px; bottom: 22px; z-index: 99999;
-        display: flex; align-items: center; gap: 9px;
+        display: flex; align-items: center; gap: 10px;
         background: linear-gradient(135deg, #1d2024 0%, #292f36 100%);
         color: #fff; border: 1px solid rgba(87, 203, 204, 0.65);
-        border-radius: 999px; padding: 11px 18px; cursor: pointer;
+        border-radius: 999px; padding: 7px 18px 7px 8px; cursor: pointer;
         box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
         font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
         transition: transform 0.2s ease, box-shadow 0.2s ease;
       }
       .fab:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(87, 203, 204, 0.25); }
+      .fab-avatar-wrap { position: relative; width: 34px; height: 34px; flex-shrink: 0; }
+      .fab-avatar {
+        width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
+        border: 2px solid #57cbcc; display: block;
+      }
       .fab-dot {
+        position: absolute; right: 0; bottom: 0;
         width: 9px; height: 9px; border-radius: 50%; background: #57cbcc;
-        box-shadow: 0 0 8px #57cbcc;
+        border: 1.5px solid #1d2024; box-shadow: 0 0 6px #57cbcc;
+      }
+      .header-left { display: flex; align-items: center; gap: 11px; }
+      .header-avatar {
+        width: 38px; height: 38px; border-radius: 50%; object-fit: cover;
+        border: 2px solid #57cbcc; flex-shrink: 0;
       }
       .panel {
         position: fixed; right: 22px; bottom: 78px; z-index: 99999;
@@ -206,14 +217,20 @@
       }
     </style>
     <button class="fab" id="rsil-fab" type="button" aria-label="開啟 AI 太陽能顧問">
-      <span class="fab-dot"></span>
+      <span class="fab-avatar-wrap">
+        <img class="fab-avatar" src="https://rsil.tw/images/ai-advisor.jpg" alt="AI 太陽能顧問" />
+        <span class="fab-dot"></span>
+      </span>
       <span>AI 太陽能顧問</span>
     </button>
     <div class="panel" id="rsil-panel" role="dialog" aria-label="紅盾國際 AI 太陽能顧問">
       <div class="header">
-        <div>
-          <div class="title">紅盾 AI 太陽能顧問</div>
-          <div class="subtitle">${WORKER_URL ? '即時 AI 連線中 · 經濟部 GL001913' : '24H 智慧試算與常見問題解答'}</div>
+        <div class="header-left">
+          <img class="header-avatar" src="https://rsil.tw/images/ai-advisor.jpg" alt="紅盾 AI 太陽能顧問" />
+          <div>
+            <div class="title">紅盾 AI 太陽能顧問</div>
+            <div class="subtitle">${WORKER_URL ? '即時 AI 連線中 · 經濟部 GL001913' : '24H 智慧試算與常見問題解答'}</div>
+          </div>
         </div>
         <button class="close-btn" id="rsil-close" type="button" aria-label="關閉">×</button>
       </div>
