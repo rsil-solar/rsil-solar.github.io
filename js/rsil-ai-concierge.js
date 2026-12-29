@@ -134,22 +134,22 @@
         transition: transform 0.2s ease, box-shadow 0.2s ease;
       }
       .fab:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(87, 203, 204, 0.28); }
-      .fab-avatar-wrap { position: relative; width: 68px; height: 68px; flex-shrink: 0; }
+      .fab-avatar-wrap { position: relative; width: 84px; height: 84px; flex-shrink: 0; }
       .fab-avatar {
-        width: 68px; height: 68px; border-radius: 50%; object-fit: cover;
+        width: 84px; height: 84px; border-radius: 50%; object-fit: cover;
         object-position: center 20%;
-        border: 2.5px solid rgba(255, 255, 255, 0.92); display: block;
+        border: 2.5px solid rgba(255, 255, 255, 0.95); display: block;
       }
       .fab-dot {
-        position: absolute; right: 2px; bottom: 2px;
-        width: 13px; height: 13px; border-radius: 50%; background: #34d399;
+        position: absolute; right: 3px; bottom: 3px;
+        width: 14px; height: 14px; border-radius: 50%; background: #34d399;
         border: 2.5px solid #1d2024; box-shadow: 0 0 6px #34d399;
       }
-      .header-left { display: flex; align-items: center; gap: 12px; }
+      .header-left { display: flex; align-items: center; gap: 13px; }
       .header-avatar {
-        width: 56px; height: 56px; border-radius: 50%; object-fit: cover;
+        width: 68px; height: 68px; border-radius: 50%; object-fit: cover;
         object-position: center 20%;
-        border: 2px solid rgba(255, 255, 255, 0.9); flex-shrink: 0;
+        border: 2.5px solid rgba(255, 255, 255, 0.92); flex-shrink: 0;
       }
       .typing-bubble {
         align-self: flex-start; display: inline-flex; align-items: center; gap: 8px;
@@ -235,20 +235,20 @@
         padding: 0 14px; font-size: 13.5px; font-weight: 700; cursor: pointer;
       }
     </style>
-    <button class="fab" id="rsil-fab" type="button" aria-label="開啟 AI 太陽能顧問">
+    <button class="fab" id="rsil-fab" type="button" aria-label="開啟紅盾太陽能顧問小茜">
       <span class="fab-avatar-wrap">
-        <img class="fab-avatar" src="https://rsil.tw/images/ai-advisor.jpg" alt="AI 太陽能顧問" />
+        <img class="fab-avatar" src="https://rsil.tw/images/ai-advisor.jpg" alt="紅盾太陽能顧問小茜" />
         <span class="fab-dot"></span>
       </span>
-      <span>AI 太陽能顧問</span>
+      <span>太陽能顧問 小茜</span>
     </button>
-    <div class="panel" id="rsil-panel" role="dialog" aria-label="紅盾國際 AI 太陽能顧問">
+    <div class="panel" id="rsil-panel" role="dialog" aria-label="紅盾太陽能顧問小茜">
       <div class="header">
         <div class="header-left">
-          <img class="header-avatar" src="https://rsil.tw/images/ai-advisor.jpg" alt="紅盾 AI 太陽能顧問" />
+          <img class="header-avatar" src="https://rsil.tw/images/ai-advisor.jpg" alt="紅盾太陽能顧問小茜" />
           <div>
-            <div class="title">紅盾 AI 太陽能顧問</div>
-            <div class="subtitle">${WORKER_URL ? '即時 AI 連線中 · 經濟部 GL001913' : '24H 智慧試算與常見問題解答'}</div>
+            <div class="title">紅盾太陽能顧問 小茜</div>
+            <div class="subtitle">${WORKER_URL ? '即時在線諮詢 · 經濟部 GL001913' : '24H 智慧試算與常見問題解答'}</div>
           </div>
         </div>
         <button class="close-btn" id="rsil-close" type="button" aria-label="關閉">×</button>
@@ -284,7 +284,7 @@
 
   addMessage(
     'bot',
-    '您好！我是紅盾國際 AI 太陽能顧問。\n您可以直接輸入屋頂坪數（例如「150坪」），或點下方常見問題，我立刻幫您解答！\n\n※ 實際建置容量與收益須以現場勘查為準。'
+    '您好，我是紅盾太陽能顧問小茜，請問有什麼可以幫到您的?'
   );
 
   CHIPS.forEach(function (c) {
