@@ -119,6 +119,28 @@ def render_blog_html(items: list[dict], updated_str: str) -> str:
     ca_count = sum(1 for x in items if x["region"] == "加拿大")
 
     cards_html = []
+    published_file = ROOT / "data" / "published-posts.json"
+    published = json.loads(published_file.read_text(encoding="utf-8")) if published_file.exists() else []
+    for p in published[:6]:
+        p_region = html.escape(p.get("region", "台灣"))
+        p_title = html.escape(p.get("title", ""))
+        p_date = html.escape(p.get("date", ""))
+        p_url = html.escape(p.get("url", ""))
+        p_img = html.escape(p.get("image", "https://rsil.tw/images/blog/blog-post-1.jpg"))
+        cards_html.append(f"""      <article class="col-lg-4 col-md-6 col-12 clearfix mb-4 news-card" data-region="{p_region}">
+        <div class="post-block" style="border:1px solid rgba(87,203,204,.4);">
+          <div class="media-wrapper">
+            <img class="img-fluid" src="{p_img}" alt="{p_title}" loading="lazy">
+          </div>
+          <div class="content">
+            <span class="news-region-badge">{p_region} ｜ 紅盾每日專欄</span>
+            <h3><a href="{p_url}">{p_title}</a></h3>
+            <p>紅盾產業觀察 ｜ {p_date}</p>
+            <a class="btn btn-main" href="{p_url}" style="align-self:flex-start;margin-top:14px;">閱讀紅盾專欄</a>
+          </div>
+        </div>
+      </article>""")
+
     for item in items:
         region = html.escape(item["region"])
         title = html.escape(item["title"])
