@@ -2,8 +2,8 @@ name: Update FiT Rates (Month-End)
 
 on:
   schedule:
-    # 16:00 UTC on days 28-31 = 00:00 Taiwan Time (UTC+8) around month-end
-    - cron: "0 16 28-31 * *"
+    # 16:05 UTC on days 28-31 = 00:05 Taiwan Time (staggered 5 min after news workflow)
+    - cron: "5 16 28-31 * *"
   workflow_dispatch:
 
 permissions:
@@ -38,5 +38,14 @@ jobs:
             echo "No FiT rate changes."
           else
             git commit -m "Monthly check: update solar FiT rates (GL001913)"
-            git push
+            pushed=false
+            for i in 1 2 3; do
+              if git pull --rebase --autostash origin master && git push origin master; then
+                pushed=true
+                break
+              fi
+              echo "Push attempt $i failed, retrying in 3s..."
+              sleep 3
+            done
+            [ "$pushed" = "true" ]
           fi
