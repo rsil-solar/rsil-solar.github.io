@@ -91,7 +91,7 @@ async function askXiaoxian(env, userMsg) {
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
           contents: [{ role: 'user', parts: [{ text: userMsg }] }],
-          generationConfig: { temperature: 0.35, maxOutputTokens: 600 }
+          generationConfig: { temperature: 0.35, maxOutputTokens: 2048 }
         })
       });
     } catch {
@@ -101,7 +101,8 @@ async function askXiaoxian(env, userMsg) {
 
     if (geminiRes.ok) {
       const data = await geminiRes.json();
-      const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || '';
+      const parts = data?.candidates?.[0]?.content?.parts || [];
+      const reply = parts.filter((p) => !p.thought && p.text).map((p) => p.text).join('').trim();
       if (reply) return { ok: true, reply };
       errors.push(`${model} (empty)`);
     } else {
