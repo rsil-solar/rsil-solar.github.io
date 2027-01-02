@@ -38,6 +38,89 @@ FALLBACK_IMAGES = [
     "https://rsil.tw/images/blog/blog-post-2.jpg",
     "https://rsil.tw/images/blog/blog-post-3.jpg",
 ]
+CACHE_FILE = ROOT / "data" / "news-image-cache.json"
+
+
+def load_image_cache() -> dict[str, str]:
+    if not CACHE_FILE.exists():
+        return {}
+    try:
+        data = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_image_cache(cache: dict[str, str], active_links: set[str]) -> None:
+    trimmed = {k: v for k, v in cache.items() if k in active_links or len(cache) <= 250}
+    if len(trimmed) > 300:
+        keys = list(trimmed.keys())[-300:]
+        trimmed = {k: trimmed[k] for k in keys}
+    CACHE_FILE.write_text(json.dumps(trimmed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def fetch_og_image_for_news(link: str) -> tuple[str | None, bool]:
+    """Return (og_image_url, hit_rate_limit)."""
+    target_url = link
+    if "news.google.com/rss/articles/" in link:
+        try:
+            req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"})
+            page = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", errors="ignore")
+            m_sig = re.search(r'data-n-a-sg="([^"]+)"', page)
+            m_ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+            m_id = re.search(r"/articles/([^?]+)", link)
+            if not (m_sig and m_ts and m_id):
+                return None, False
+            art_id, sig, ts = m_id.group(1), m_sig.group(1), m_ts.group(1)
+            payload = json.dumps([[
+                [
+                    "Fbv4je",
+                    json.dumps([
+                        "garturlreq",
+                        [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                         "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
+                        art_id, int(ts), sig,
+                    ]),
+                    None,
+                    "generic",
+                ]
+            ]])
+            body = urllib.parse.urlencode({"f.req": payload}).encode("utf-8")
+            r2 = urllib.request.Request(
+                "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+                data=body,
+                headers={
+                    "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                    "User-Agent": "Mozilla/5.0",
+                },
+            )
+            res = urllib.request.urlopen(r2, timeout=8).read().decode("utf-8", errors="ignore")
+            m_url = re.search(r'garturlres\\",\\"(https?://[^\\"]+)\\"', res)
+            if not m_url:
+                return None, False
+            target_url = m_url.group(1).replace("\\u003d", "=").replace("\\u0026", "&")
+        except Exception as exc:
+            return None, "429" in str(exc)
+
+    try:
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        }
+        req = urllib.request.Request(target_url, headers=headers)
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            art_html = resp.read(180000).decode("utf-8", errors="ignore")
+        og = (
+            re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']', art_html, re.I)
+            or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']', art_html, re.I)
+        )
+        if not og:
+            return None, False
+        img_url = urllib.parse.urljoin(target_url, html.unescape(og.group(1).strip()))
+        if img_url.startswith("https://") and not any(bad in img_url.lower() for bad in ("favicon", "sprite", "1x1")):
+            return img_url, False
+    except Exception:
+        pass
+    return None, False
 
 
 def has_cjk(text: str) -> bool:
@@ -117,9 +200,24 @@ def collect_100_news() -> list[dict]:
         selected.extend(overflow[: 100 - len(selected)])
 
     selected.sort(key=lambda x: x["timestamp"], reverse=True)
-    for idx, item in enumerate(selected[:100]):
-        item["image"] = FALLBACK_IMAGES[idx % len(FALLBACK_IMAGES)]
-    return selected[:100]
+    top_100 = selected[:100]
+    cache = load_image_cache()
+    fetched_new = 0
+    for idx, item in enumerate(top_100):
+        link = item["link"]
+        if link not in cache and fetched_new < 12:
+            og_img, rate_limited = fetch_og_image_for_news(link)
+            if rate_limited:
+                print("Google News rate-limited during og:image fetch; using fallback for remaining.")
+                fetched_new = 12
+            else:
+                cache[link] = og_img or ""
+                fetched_new += 1
+                time.sleep(1.2)
+        item["image"] = cache.get(link) or FALLBACK_IMAGES[idx % len(FALLBACK_IMAGES)]
+
+    save_image_cache(cache, {x["link"] for x in top_100})
+    return top_100
 
 
 def render_blog_html(items: list[dict], updated_str: str) -> str:
@@ -161,7 +259,7 @@ def render_blog_html(items: list[dict], updated_str: str) -> str:
         cards_html.append(f"""      <article class="col-lg-4 col-md-6 col-12 clearfix mb-4 news-card" data-region="{region}">
         <div class="post-block">
           <div class="media-wrapper">
-            <img class="img-fluid" src="{image}" alt="{title}" loading="lazy">
+            <img class="img-fluid" src="{image}" alt="{title}" loading="lazy" onerror="this.onerror=null;this.src='https://rsil.tw/images/blog/1.jpg';">
           </div>
           <div class="content">
             <span class="news-region-badge">{region}</span>
