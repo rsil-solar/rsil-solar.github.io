@@ -25,6 +25,15 @@ FEEDS = [
 ]
 
 FALLBACK_IMAGES = [
+    "https://rsil.tw/images/blog/1.jpg",
+    "https://rsil.tw/images/blog/2.jpg",
+    "https://rsil.tw/images/blog/3.jpg",
+    "https://rsil.tw/images/blog/4.jpg",
+    "https://rsil.tw/images/blog/5.jpg",
+    "https://rsil.tw/images/blog/1generate.jpg",
+    "https://rsil.tw/images/blog/2generate.jpg",
+    "https://rsil.tw/images/blog/3generate.jpg",
+    "https://rsil.tw/images/blog/4generate.jpg",
     "https://rsil.tw/images/blog/blog-post-1.jpg",
     "https://rsil.tw/images/blog/blog-post-2.jpg",
     "https://rsil.tw/images/blog/blog-post-3.jpg",

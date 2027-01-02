@@ -17,6 +17,37 @@ NEWS_FILE = ROOT / "data" / "solar-news.json"
 PUBLISHED_FILE = ROOT / "data" / "published-posts.json"
 SITEMAP_FILE = ROOT / "sitemap.xml"
 
+DAILY_IMAGES = [
+    "https://rsil.tw/images/backgrounds/tesla-solar-hero.jpg",
+    "https://rsil.tw/images/blog/1.jpg",
+    "https://rsil.tw/images/blog/2.jpg",
+    "https://rsil.tw/images/blog/3.jpg",
+    "https://rsil.tw/images/blog/4.jpg",
+    "https://rsil.tw/images/blog/5.jpg",
+    "https://rsil.tw/images/blog/1generate.jpg",
+    "https://rsil.tw/images/blog/2generate.jpg",
+    "https://rsil.tw/images/blog/3generate.jpg",
+    "https://rsil.tw/images/blog/4generate.jpg",
+    "https://rsil.tw/images/blog/blog-post-1.jpg",
+    "https://rsil.tw/images/blog/blog-post-2.jpg",
+    "https://rsil.tw/images/blog/blog-post-3.jpg",
+    "https://rsil.tw/images/portfolio/12.jpg",
+    "https://rsil.tw/images/portfolio/22.jpg",
+    "https://rsil.tw/images/portfolio/32.jpg",
+    "https://rsil.tw/images/portfolio/42.jpg",
+    "https://rsil.tw/images/portfolio/52.jpg",
+]
+
+
+def pick_daily_image(date_str: str, published: list[dict]) -> str:
+    last_img = published[0].get("image") if published else None
+    day_idx = sum(ord(c) for c in date_str) + len(published)
+    for offset in range(len(DAILY_IMAGES)):
+        candidate = DAILY_IMAGES[(day_idx + offset) % len(DAILY_IMAGES)]
+        if candidate != last_img:
+            return candidate
+    return DAILY_IMAGES[0]
+
 
 def generate_commentary(item: dict, api_key: str) -> list[str]:
     if api_key:
@@ -252,6 +283,9 @@ def main() -> None:
         print("No news item available.")
         return
 
+    chosen = dict(chosen)
+    chosen["image"] = pick_daily_image(date_str, published)
+
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     paragraphs = generate_commentary(chosen, api_key)
 
@@ -266,7 +300,7 @@ def main() -> None:
         "region": chosen.get("region", "台灣"),
         "title": chosen["title"],
         "source": chosen.get("source", ""),
-        "image": chosen.get("image", "https://rsil.tw/images/blog/blog-post-1.jpg"),
+        "image": chosen["image"],
         "url": page_url,
         "orig_link": chosen["link"],
         "summary": paragraphs[0][:120],
