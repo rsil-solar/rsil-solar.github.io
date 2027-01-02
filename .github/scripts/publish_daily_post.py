@@ -8,6 +8,7 @@ import json
 import os
 import pathlib
 import re
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -47,6 +48,81 @@ def pick_daily_image(date_str: str, published: list[dict]) -> str:
         if candidate != last_img:
             return candidate
     return DAILY_IMAGES[0]
+
+
+def resolve_google_news_url(link: str) -> str:
+    if "news.google.com/rss/articles/" not in link:
+        return link
+    try:
+        req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"})
+        page = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", errors="ignore")
+        m_sig = re.search(r'data-n-a-sg="([^"]+)"', page)
+        m_ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+        m_id = re.search(r"/articles/([^?]+)", link)
+        if not (m_sig and m_ts and m_id):
+            return link
+        art_id, sig, ts = m_id.group(1), m_sig.group(1), m_ts.group(1)
+        payload = json.dumps([[
+            [
+                "Fbv4je",
+                json.dumps([
+                    "garturlreq",
+                    [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                     "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
+                    art_id, int(ts), sig,
+                ]),
+                None,
+                "generic",
+            ]
+        ]])
+        body = urllib.parse.urlencode({"f.req": payload}).encode("utf-8")
+        r2 = urllib.request.Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data=body,
+            headers={
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "User-Agent": "Mozilla/5.0",
+            },
+        )
+        res = urllib.request.urlopen(r2, timeout=8).read().decode("utf-8", errors="ignore")
+        m_url = re.search(r'garturlres\\",\\"(https?://[^\\"]+)\\"', res)
+        if m_url:
+            return m_url.group(1).replace("\\u003d", "=").replace("\\u0026", "&")
+    except Exception as exc:
+        print(f"Google News decode skipped: {exc}")
+    return link
+
+
+def fetch_article_image(article_url: str, slug: str) -> str | None:
+    try:
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        }
+        req = urllib.request.Request(article_url, headers=headers)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            art_html = resp.read(200000).decode("utf-8", errors="ignore")
+        og = (
+            re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']', art_html, re.I)
+            or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']', art_html, re.I)
+        )
+        if not og:
+            return None
+        img_url = urllib.parse.urljoin(article_url, html.unescape(og.group(1).strip()))
+        img_req = urllib.request.Request(img_url, headers={**headers, "Referer": article_url})
+        with urllib.request.urlopen(img_req, timeout=10) as img_resp:
+            ctype = (img_resp.headers.get("Content-Type") or "").lower()
+            data = img_resp.read(3 * 1024 * 1024)
+        if len(data) < 5000 or ("image" not in ctype and not img_url.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))):
+            return None
+        ext = ".png" if "png" in ctype else (".webp" if "webp" in ctype else ".jpg")
+        img_dir = ROOT / "images" / "blog"
+        img_dir.mkdir(parents=True, exist_ok=True)
+        out_path = img_dir / f"{slug}{ext}"
+        out_path.write_bytes(data)
+        return f"https://rsil.tw/images/blog/{slug}{ext}"
+    except Exception as exc:
+        print(f"Article image fetch skipped: {exc}")
+        return None
 
 
 def generate_commentary(item: dict, api_key: str) -> list[str]:
@@ -284,7 +360,8 @@ def main() -> None:
         return
 
     chosen = dict(chosen)
-    chosen["image"] = pick_daily_image(date_str, published)
+    real_url = resolve_google_news_url(chosen["link"])
+    chosen["image"] = fetch_article_image(real_url, slug) or pick_daily_image(date_str, published)
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     paragraphs = generate_commentary(chosen, api_key)
