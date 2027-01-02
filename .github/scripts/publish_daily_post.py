@@ -382,7 +382,7 @@ def main() -> None:
         "orig_link": chosen["link"],
         "summary": paragraphs[0][:120],
     })
-    PUBLISHED_FILE.write_text(json.dumps(published[:60], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    PUBLISHED_FILE.write_text(json.dumps(published, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     update_sitemap(page_url, date_str)
     push_telegram(chosen, page_url, paragraphs[0][:140])

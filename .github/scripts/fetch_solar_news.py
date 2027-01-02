@@ -228,7 +228,7 @@ def render_blog_html(items: list[dict], updated_str: str) -> str:
     cards_html = []
     published_file = ROOT / "data" / "published-posts.json"
     published = json.loads(published_file.read_text(encoding="utf-8")) if published_file.exists() else []
-    for p in published[:6]:
+    for p in published:
         p_region = html.escape(p.get("region", "台灣"))
         p_title = html.escape(p.get("title", ""))
         p_date = html.escape(p.get("date", ""))
